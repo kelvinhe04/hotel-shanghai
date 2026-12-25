@@ -1,0 +1,2609 @@
+[
+{
+"id": "cama-1",
+"src": "abo",
+"ref": "B075QDMWTP",
+"path": "P/B075QDMWTP.glb",
+"dims": [
+2.04,
+1.52,
+2.38
+],
+"f": 31880,
+"n": "Amazon Brand – Rivet Payton Mid-Century Modern Tufted King Bed with Headboard, 8"
+},
+{
+"id": "cama-2",
+"src": "abo",
+"ref": "B075QFCJWK",
+"path": "K/B075QFCJWK.glb",
+"dims": [
+2.07,
+1.24,
+2.34
+],
+"f": 39612,
+"n": "Amazon Brand – Rivet Gwyneth Mid-Century Velvet Queen Bed, 92.1\" L, Jade Green"
+},
+{
+"id": "cama-3",
+"src": "abo",
+"ref": "B07B4ZQQNC",
+"path": "C/B07B4ZQQNC.glb",
+"dims": [
+1.71,
+1.43,
+2.39
+],
+"f": 40370,
+"n": "Amazon Brand – Stone & Beam Prudence Tufted Queen Bed, 66\"W, Spinnsol Indigo"
+},
+{
+"id": "cama-4",
+"src": "abo",
+"ref": "B07B4ZFD1C",
+"path": "C/B07B4ZFD1C.glb",
+"dims": [
+1.7,
+1.43,
+2.23
+],
+"f": 65470,
+"n": "Amazon Brand – Stone & Beam Prudence Tufted King Bed, 84\"W, Curious Charcoal"
+},
+{
+"id": "cama-5",
+"src": "abo",
+"ref": "B07B4W5V3C",
+"path": "C/B07B4W5V3C.glb",
+"dims": [
+1.71,
+1.44,
+2.37
+],
+"f": 34412,
+"n": "Amazon Brand – Stone & Beam Tisbury Nailhead Trim Queen Bed, 66\"W, Curious Pearl"
+},
+{
+"id": "cama-6",
+"src": "abo",
+"ref": "B075QLB1ZZ",
+"path": "Z/B075QLB1ZZ.glb",
+"dims": [
+1.71,
+1.41,
+2.24
+],
+"f": 41130,
+"n": "Amazon Brand – Stone & Beam Darby Wingback Full / Queen Upholstered Headboard, 6"
+},
+{
+"id": "cama-7",
+"src": "abo",
+"ref": "B075QBL1V8",
+"path": "8/B075QBL1V8.glb",
+"dims": [
+2.14,
+1.47,
+2.29
+],
+"f": 20194,
+"n": "Stone & Beam Clifton Modern Upholstered King Bed with Headboard, 84.25\"W, Cream"
+},
+{
+"id": "cama-8",
+"src": "abo",
+"ref": "B075X2LMTC",
+"path": "C/B075X2LMTC.glb",
+"dims": [
+1.59,
+1.28,
+2.17
+],
+"f": 21196,
+"n": "Amazon Brand – Rivet Subtle Mid-Century Arch Fabric Queen Bed Frame With Wood Tr"
+},
+{
+"id": "sofa-1",
+"src": "abo",
+"ref": "B07VNL8WXY",
+"path": "Y/B07VNL8WXY.glb",
+"dims": [
+1.84,
+0.84,
+0.82
+],
+"f": 59374,
+"n": "Amazon Brand - Movian Lina - Divano a 2 posti e mezzo, 82 x 184 x 82 cm (Lu x La"
+},
+{
+"id": "sofa-2",
+"src": "abo",
+"ref": "B07K9JL76J",
+"path": "J/B07K9JL76J.glb",
+"dims": [
+2.3,
+0.87,
+0.96
+],
+"f": 64266,
+"n": "Amazon Brand - Movian Ackan 3-Seater Upholstered Sofa, 209 x 87 x 80 cm, Stain-R"
+},
+{
+"id": "sofa-3",
+"src": "abo",
+"ref": "B0831XJQLB",
+"path": "B/B0831XJQLB.glb",
+"dims": [
+2.24,
+0.9,
+0.91
+],
+"f": 37388,
+"n": "Amazon Brand – Stone & Beam Rosemont Vintage Tufted Sofa Couch with Nailheads, 8"
+},
+{
+"id": "sofa-4",
+"src": "abo",
+"ref": "B07BKK336B",
+"path": "B/B07BKK336B.glb",
+"dims": [
+1.88,
+0.77,
+0.92
+],
+"f": 201199,
+"n": "Amazon Brand – Rivet Aiden Tufted Mid-Century Modern Velvet Bench Loveseat Sofa,"
+},
+{
+"id": "sofa-5",
+"src": "abo",
+"ref": "B073ZRNDP4",
+"path": "4/B073ZRNDP4.glb",
+"dims": [
+2.21,
+1.0,
+0.85
+],
+"f": 33320,
+"n": "Amazon Brand – Rivet Emerly Modern Sofa, 83.5\"W, Navy"
+},
+{
+"id": "sofa-6",
+"src": "abo",
+"ref": "B07QGSZ7NV",
+"path": "V/B07QGSZ7NV.glb",
+"dims": [
+2.18,
+0.87,
+1.51
+],
+"f": 59180,
+"n": "Amazon Brand – Rivet Aiden Mid-Century Sectional with Tapered Wood Legs, 86\"W, L"
+},
+{
+"id": "sofa-7",
+"src": "abo",
+"ref": "B07HZ6RKSG",
+"path": "G/B07HZ6RKSG.glb",
+"dims": [
+2.23,
+0.96,
+1.5
+],
+"f": 48684,
+"n": "Amazon Brand – Rivet Goodwin Modern Sectional Sofa, 88.6\"W, Navy Blue"
+},
+{
+"id": "sofa-8",
+"src": "abo",
+"ref": "B082QCW3NJ",
+"path": "J/B082QCW3NJ.glb",
+"dims": [
+2.27,
+0.78,
+0.96
+],
+"f": 59988,
+"n": "Amazon Brand – Rivet Bigelow Modern Sofa with Square Legs, 89.4\"W, Light Grey"
+},
+{
+"id": "sillon-1",
+"src": "abo",
+"ref": "B082QBH69W",
+"path": "W/B082QBH69W.glb",
+"dims": [
+0.76,
+0.84,
+0.79
+],
+"f": 19784,
+"n": "Amazon Brand – Rivet Theresa Modern Upholstered Accent Chair, 30\"W, Gray"
+},
+{
+"id": "sillon-2",
+"src": "abo",
+"ref": "B07QGSZ4YJ",
+"path": "J/B07QGSZ4YJ.glb",
+"dims": [
+0.68,
+0.71,
+0.66
+],
+"f": 42450,
+"n": "Amazon Brand – Rivet Slade Contemporary Living Room Accent Swivel Chair, 27\"W, A"
+},
+{
+"id": "sillon-3",
+"src": "abo",
+"ref": "B07J2R9Y7F",
+"path": "F/B07J2R9Y7F.glb",
+"dims": [
+0.68,
+0.86,
+0.71
+],
+"f": 29278,
+"n": "Amazon Brand – Rivet Willard Contemporary Accent Lounge Chair, 26\"W, Slate"
+},
+{
+"id": "sillon-4",
+"src": "abo",
+"ref": "B075YQ8QWK",
+"path": "K/B075YQ8QWK.glb",
+"dims": [
+0.58,
+0.81,
+0.65
+],
+"f": 16311,
+"n": "Amazon Brand – Rivet Alfred Mid-Century Modern Wide Curved Back Accent Kitchen D"
+},
+{
+"id": "sillon-5",
+"src": "abo",
+"ref": "B075X2WN36",
+"path": "6/B075X2WN36.glb",
+"dims": [
+0.85,
+0.89,
+0.78
+],
+"f": 34358,
+"n": "Amazon Brand – Rivet Curved Tufted Velvet Accent Chair, Marina Mid-Century, 28.7"
+},
+{
+"id": "sillon-6",
+"src": "abo",
+"ref": "B0853VN8BT",
+"path": "T/B0853VN8BT.glb",
+"dims": [
+0.85,
+0.85,
+0.91
+],
+"f": 25912,
+"n": "Amazon Brand – Stone & Beam Elisabet Upholstered Swivel Chair, 33.5\"W, Midnight"
+},
+{
+"id": "sillon-7",
+"src": "abo",
+"ref": "B075X5445L",
+"path": "L/B075X5445L.glb",
+"dims": [
+0.85,
+1.07,
+0.96
+],
+"f": 15544,
+"n": "Amazon Brand – Rivet Parks Mid-Century Modern Wingback Leather Accent Chair, 30."
+},
+{
+"id": "sillon-8",
+"src": "abo",
+"ref": "B07DBJ1H18",
+"path": "8/B07DBJ1H18.glb",
+"dims": [
+0.58,
+0.75,
+0.61
+],
+"f": 37265,
+"n": "Amazon Brand – Ravenna Home Tufted Armless English Roll Traditional Accent Chair"
+},
+{
+"id": "sillon-9",
+"src": "abo",
+"ref": "B082QBZB1Q",
+"path": "Q/B082QBZB1Q.glb",
+"dims": [
+0.76,
+0.84,
+0.79
+],
+"f": 19428,
+"n": "Amazon Brand – Rivet Theresa Modern Upholstered Accent Chair, 30\"W, Cream"
+},
+{
+"id": "sillon-10",
+"src": "abo",
+"ref": "B082QCVWWF",
+"path": "F/B082QCVWWF.glb",
+"dims": [
+0.74,
+0.83,
+0.8
+],
+"f": 17300,
+"n": "Amazon Brand – Rivet Spear Mid-Century Modern Channel Tufted Leather Accent Chai"
+},
+{
+"id": "sillon-11",
+"src": "abo",
+"ref": "B07J2Z2DT6",
+"path": "6/B07J2Z2DT6.glb",
+"dims": [
+0.82,
+0.86,
+0.99
+],
+"f": 36120,
+"n": "Amazon Brand – Rivet Coen Contemporary Modern Upholstered Accent Swivel Chair, 3"
+},
+{
+"id": "sillon-12",
+"src": "abo",
+"ref": "B075X4JB42",
+"path": "2/B075X4JB42.glb",
+"dims": [
+0.87,
+0.77,
+0.88
+],
+"f": 95586,
+"n": "Amazon Brand – Rivet Eva Mid-Century Modern Tufted Velvet Down-Filled Accent Cha"
+},
+{
+"id": "divan-1",
+"src": "abo",
+"ref": "B07MSWR88Q",
+"path": "Q/B07MSWR88Q.glb",
+"dims": [
+0.68,
+0.79,
+1.38
+],
+"f": 35218,
+"n": "Amazon Brand – Ravenna Home Classic Tufted Chaise Lounge, 58.3\"L - Mist Grey"
+},
+{
+"id": "divan-2",
+"src": "abo",
+"ref": "B07B4G5RBN",
+"path": "N/B07B4G5RBN.glb",
+"dims": [
+0.89,
+0.86,
+1.78
+],
+"f": 9490,
+"n": "Amazon Brand – Stone & Beam Varon Modern Lounge Daybed Chaise, 34.2\"W, Dark Grey"
+},
+{
+"id": "silla-1",
+"src": "abo",
+"ref": "B075Z6S94K",
+"path": "K/B075Z6S94K.glb",
+"dims": [
+0.64,
+0.87,
+0.68
+],
+"f": 18980,
+"n": "Amazon Brand – Rivet Mid-Century Swope Curved Arm Swivel Office Chair, 26\"W, Aqu"
+},
+{
+"id": "silla-2",
+"src": "abo",
+"ref": "B082BL45ZV",
+"path": "V/B082BL45ZV.glb",
+"dims": [
+0.65,
+0.96,
+0.63
+],
+"f": 128054,
+"n": "Amazon Brand – Rivet Modern Upholstered Swivel Home Office Task Chair, 25.5\"W, B"
+},
+{
+"id": "silla-3",
+"src": "abo",
+"ref": "B07HSG7KWF",
+"path": "F/B07HSG7KWF.glb",
+"dims": [
+0.42,
+0.74,
+0.49
+],
+"f": 25076,
+"n": "Amazon Brand – Rivet Modern Leather Swivel Desk Armless Office Chair 30.6 Inch H"
+},
+{
+"id": "silla-4",
+"src": "abo",
+"ref": "B075Z6S8FF",
+"path": "F/B075Z6S8FF.glb",
+"dims": [
+0.64,
+1.03,
+0.76
+],
+"f": 44451,
+"n": "Stone & Beam Leather Swivel Office Chair on Wheels, 26.4\"W, Brown"
+},
+{
+"id": "consola-1",
+"src": "abo",
+"ref": "B07HSF15FW",
+"path": "W/B07HSF15FW.glb",
+"dims": [
+0.95,
+0.86,
+0.45
+],
+"f": 39848,
+"n": "Amazon Brand – Rivet Solid Wood Buffet with Wine Rack and Iron Base, 33.86\"H, Br"
+},
+{
+"id": "consola-2",
+"src": "abo",
+"ref": "B07HSDP2CP",
+"path": "P/B07HSDP2CP.glb",
+"dims": [
+0.97,
+0.85,
+0.45
+],
+"f": 4881,
+"n": "Amazon Brand – Rivet Modern Chest of Drawers with Diamond Pattern 17.3\"W, Walnut"
+},
+{
+"id": "consola-3",
+"src": "abo",
+"ref": "B074KMW499",
+"path": "9/B074KMW499.glb",
+"dims": [
+1.54,
+0.58,
+0.38
+],
+"f": 13048,
+"n": "Amazon Brand – Stone & Beam Glenwood Entertainment TV Console Media Stand, 68\"W,"
+},
+{
+"id": "consola-4",
+"src": "abo",
+"ref": "B07B7GYMQ9",
+"path": "9/B07B7GYMQ9.glb",
+"dims": [
+1.88,
+0.72,
+0.47
+],
+"f": 81802,
+"n": "Amazon Brand – Stone & Beam Alan Casual Wood Media TV Console Table, 74\"W, Washe"
+},
+{
+"id": "consola-5",
+"src": "abo",
+"ref": "B07QJLYCBS",
+"path": "S/B07QJLYCBS.glb",
+"dims": [
+1.3,
+0.6,
+0.5
+],
+"f": 21782,
+"n": "Amazon Brand – Rivet Modern Media Cabinet, 47\"W, Gray"
+},
+{
+"id": "consola-6",
+"src": "abo",
+"ref": "B07B78G1BW",
+"path": "W/B07B78G1BW.glb",
+"dims": [
+1.36,
+0.8,
+0.48
+],
+"f": 41101,
+"n": "Amazon Brand – Rivet Ian Mid-Century Modern Wood Buffet Bar Cabinet Credenza, Br"
+},
+{
+"id": "comoda-1",
+"src": "abo",
+"ref": "B075X2PC3L",
+"path": "L/B075X2PC3L.glb",
+"dims": [
+1.56,
+0.87,
+0.46
+],
+"f": 7690,
+"n": "Amazon Brand – Rivet Mid-Century Leonard 2-Tone Bedroom Dresser, 62\"W, Walnut, B"
+},
+{
+"id": "comoda-2",
+"src": "abo",
+"ref": "B071FJR479",
+"path": "9/B071FJR479.glb",
+"dims": [
+1.52,
+0.89,
+0.51
+],
+"f": 5920,
+"n": "Amazon Brand – Rivet West, Mid-Century, Oak Distinct Grain, 6-Drawer Dresser, 60"
+},
+{
+"id": "comoda-3",
+"src": "abo",
+"ref": "B07B4VXZZC",
+"path": "C/B07B4VXZZC.glb",
+"dims": [
+1.05,
+0.99,
+0.46
+],
+"f": 31966,
+"n": "Amazon Brand – Stone & Beam Gould Contemporary Wood Bedroom Dresser Chest, 18\", "
+},
+{
+"id": "comoda-4",
+"src": "abo",
+"ref": "B07HSH4WFB",
+"path": "B/B07HSH4WFB.glb",
+"dims": [
+0.92,
+0.8,
+0.45
+],
+"f": 4366,
+"n": "Amazon Brand – Rivet Modern Chest of Drawers with Diamond Pattern, 17.7 Inch Wid"
+},
+{
+"id": "ropero-1",
+"src": "abo",
+"ref": "B07JGPKZYT",
+"path": "T/B07JGPKZYT.glb",
+"dims": [
+1.81,
+2.07,
+0.58
+],
+"f": 6160,
+"n": "Amazon Brand - Movian Mira 4-Door Wardrobe with Mirrors, 181 x 207 x 58cm, Light"
+},
+{
+"id": "ropero-2",
+"src": "abo",
+"ref": "B07GFS1R5B",
+"path": "B/B07GFS1R5B.glb",
+"dims": [
+1.29,
+1.91,
+0.51
+],
+"f": 8400,
+"n": "Amazon Brand - Movian Indre 3-Door 3-Drawer Wardrobe, 129 x 51 x 191cm, Dark Gre"
+},
+{
+"id": "ropero-3",
+"src": "abo",
+"ref": "B07H8JN9QF",
+"path": "F/B07H8JN9QF.glb",
+"dims": [
+2.0,
+2.16,
+0.6
+],
+"f": 1460,
+"n": "Amazon Brand - Movian Morava 4-Door 2-Drawer Wardrobe with Mirrors, 200 x 59 x 2"
+},
+{
+"id": "ropero-4",
+"src": "abo",
+"ref": "B015IPNVFW",
+"path": "W/B015IPNVFW.glb",
+"dims": [
+3.0,
+2.36,
+0.58
+],
+"f": 5904,
+"n": "Solutions 14840 203 Revolving Door Wardrobe with 6 Doors, Arctic White/Front Var"
+},
+{
+"id": "ropero-5",
+"src": "abo",
+"ref": "B07RMYWFHY",
+"path": "Y/B07RMYWFHY.glb",
+"dims": [
+1.01,
+2.0,
+0.57
+],
+"f": 7224,
+"n": "AmazonBasics Sideboard"
+},
+{
+"id": "ropero-6",
+"src": "abo",
+"ref": "B07H8V7P3H",
+"path": "H/B07H8V7P3H.glb",
+"dims": [
+1.0,
+1.96,
+0.6
+],
+"f": 1620,
+"n": "Amazon Brand - Movian Moselle 2-Door Wardrobe, 100 x 60 x 196 cm, Light Brown Oa"
+},
+{
+"id": "ropero2-1",
+"src": "abo",
+"ref": "B07GFWW3S8",
+"path": "8/B07GFWW3S8.glb",
+"dims": [
+1.78,
+1.96,
+0.63
+],
+"f": 7880,
+"n": "Amazon Brand - Movian Kolva Sliding 2-Door Wardrobe, 180 x 61 x 197cm, Dark Grey"
+},
+{
+"id": "ropero2-2",
+"src": "abo",
+"ref": "B07S74K5Y9",
+"path": "9/B07S74K5Y9.glb",
+"dims": [
+0.98,
+1.92,
+0.58
+],
+"f": 27294,
+"n": "Marque Amazon - Movian - Armoire à 2 portes, 65 x 41 x 198 cm, Blanc"
+},
+{
+"id": "ropero2-3",
+"src": "abo",
+"ref": "B07JGMW8DG",
+"path": "G/B07JGMW8DG.glb",
+"dims": [
+0.86,
+2.04,
+0.6
+],
+"f": 9762,
+"n": "Amazon Brand - Movian Fils 2-Door Wardrobe, 86 x 198cm, White/Light Brown Oak-Ef"
+},
+{
+"id": "ropero2-4",
+"src": "abo",
+"ref": "B07JGPKSCB",
+"path": "B/B07JGPKSCB.glb",
+"dims": [
+1.4,
+2.07,
+0.58
+],
+"f": 7968,
+"n": "Marque Amazon - Movian - Armoire 3 portes avec miroir Mira, 140 x 207 x 58 cm, C"
+},
+{
+"id": "noche-1",
+"src": "abo",
+"ref": "B075Z8GZ9X",
+"path": "X/B075Z8GZ9X.glb",
+"dims": [
+0.61,
+0.61,
+0.45
+],
+"f": 16978,
+"n": "Amazon Brand – Stone & Beam Bateman Casual Rustic Wood Bedside Table Nightstand,"
+},
+{
+"id": "noche-2",
+"src": "abo",
+"ref": "B07177355J",
+"path": "J/B07177355J.glb",
+"dims": [
+0.56,
+0.58,
+0.44
+],
+"f": 2020,
+"n": "Amazon Brand – Rivet West, Mid-Century, Oak Nightstand Bedside, 1-Drawer Table, "
+},
+{
+"id": "noche-3",
+"src": "abo",
+"ref": "B075X3WD5T",
+"path": "T/B075X3WD5T.glb",
+"dims": [
+0.56,
+0.58,
+0.44
+],
+"f": 3272,
+"n": "Amazon Brand – Rivet Mid-Century Modern Leonard 2-Tone Nightstand Table, 22\"W, W"
+},
+{
+"id": "noche-4",
+"src": "abo",
+"ref": "B07B4ZPH19",
+"path": "9/B07B4ZPH19.glb",
+"dims": [
+0.61,
+0.61,
+0.44
+],
+"f": 11182,
+"n": "Amazon Brand – Rivet Mid-Century Modern Industrial Geometric Carved Wood Bedroom"
+},
+{
+"id": "noche-5",
+"src": "abo",
+"ref": "B07B4Y45RJ",
+"path": "J/B07B4Y45RJ.glb",
+"dims": [
+0.61,
+0.6,
+0.45
+],
+"f": 32881,
+"n": "Amazon Brand – Rivet Mid-Century Modern Curved and Hairpin Nightstand, Brass Har"
+},
+{
+"id": "noche-6",
+"src": "abo",
+"ref": "B072ZK885L",
+"path": "L/B072ZK885L.glb",
+"dims": [
+0.38,
+0.54,
+0.38
+],
+"f": 18612,
+"n": "Amazon Brand – Rivet King Street Industrial Floating Side Table Night Stand, Wal"
+},
+{
+"id": "noche-7",
+"src": "abo",
+"ref": "B07B4VXXJC",
+"path": "C/B07B4VXXJC.glb",
+"dims": [
+0.6,
+0.61,
+0.43
+],
+"f": 6388,
+"n": "Amazon Brand – Rivet Modern Wood and Antique Mirror Panel Bedside Nightstand, Br"
+},
+{
+"id": "noche-8",
+"src": "abo",
+"ref": "B07RPZSM4W",
+"path": "W/B07RPZSM4W.glb",
+"dims": [
+0.45,
+0.53,
+0.38
+],
+"f": 13504,
+"n": "AmazonBasics - 1-Drawer 1-Shelf Bedside Table, 45 x 38 x 53 cm, Beige with Grey "
+},
+{
+"id": "lampara-1",
+"src": "abo",
+"ref": "B075X2R3BX",
+"path": "X/B075X2R3BX.glb",
+"dims": [
+0.23,
+0.42,
+0.23
+],
+"f": 20086,
+"n": "Amazon Brand – Rivet Mid-Century Modern Square Pillar Living Room Table Lamp Wit"
+},
+{
+"id": "lampara-2",
+"src": "abo",
+"ref": "B07B4ZXKFQ",
+"path": "Q/B07B4ZXKFQ.glb",
+"dims": [
+0.32,
+0.61,
+0.32
+],
+"f": 9130,
+"n": "Amazon Brand – Stone & Beam Modern Art Deco Living Room Table Desk Lamp With Lig"
+},
+{
+"id": "lampara-3",
+"src": "abo",
+"ref": "B075X2LLWF",
+"path": "F/B075X2LLWF.glb",
+"dims": [
+0.15,
+0.25,
+0.14
+],
+"f": 5572,
+"n": "Amazon Brand – Rivet Modern Glass Globe Living Room Table Desk Lamp With LED Lig"
+},
+{
+"id": "lampara-4",
+"src": "abo",
+"ref": "B07HK8YHB7",
+"path": "7/B07HK8YHB7.glb",
+"dims": [
+0.31,
+0.58,
+0.31
+],
+"f": 13116,
+"n": "Amazon Brand – Rivet Mid-Century Modern Cone Nightstand Table Desk Lamp with LED"
+},
+{
+"id": "lampara-5",
+"src": "abo",
+"ref": "B0825DG9NH",
+"path": "H/B0825DG9NH.glb",
+"dims": [
+0.25,
+0.5,
+0.25
+],
+"f": 21958,
+"n": "Amazon Brand – Stone & Beam Contemporary Ceramic Table Lamp With Real Wood Base,"
+},
+{
+"id": "lampara-6",
+"src": "abo",
+"ref": "B0825DBCHF",
+"path": "F/B0825DBCHF.glb",
+"dims": [
+0.23,
+0.44,
+0.23
+],
+"f": 83732,
+"n": "Amazon Brand – Rivet Scandinavian Blond-Wood Table Lamp with Metal Base, LED Bul"
+},
+{
+"id": "lampara-7",
+"src": "abo",
+"ref": "B075X2NLKP",
+"path": "P/B075X2NLKP.glb",
+"dims": [
+0.37,
+0.61,
+0.37
+],
+"f": 9760,
+"n": "Stone & Beam Leland Modern Textured Ceramic Bedroom Table Desk Lamp With LED Lig"
+},
+{
+"id": "pie-1",
+"src": "abo",
+"ref": "B07374SBFL",
+"path": "L/B07374SBFL.glb",
+"dims": [
+0.25,
+1.53,
+0.43
+],
+"f": 40130,
+"n": "Amazon Brand – Rivet Adjustable Arm Mid-Century Modern Living Room Standing Floo"
+},
+{
+"id": "pie-2",
+"src": "abo",
+"ref": "B07HKF28GD",
+"path": "D/B07HKF28GD.glb",
+"dims": [
+0.34,
+1.54,
+0.34
+],
+"f": 12636,
+"n": "Amazon Brand – Rivet Contemporary Standing Floor Lamp with LED Light Bulb, 58.5\""
+},
+{
+"id": "pie-3",
+"src": "abo",
+"ref": "B073751DMK",
+"path": "K/B073751DMK.glb",
+"dims": [
+0.47,
+1.47,
+0.23
+],
+"f": 4154,
+"n": "Amazon Brand – Stone & Beam Modern Metal Cut-Out Living Room Standing Floor Lamp"
+},
+{
+"id": "pie-4",
+"src": "abo",
+"ref": "B07374C6R9",
+"path": "9/B07374C6R9.glb",
+"dims": [
+0.42,
+1.48,
+0.42
+],
+"f": 4796,
+"n": "Amazon Brand – Stone & Beam Glass Column Living Room Standing Floor Lamp With Li"
+},
+{
+"id": "pie-5",
+"src": "abo",
+"ref": "B073P2CP5G",
+"path": "G/B073P2CP5G.glb",
+"dims": [
+0.54,
+1.47,
+0.54
+],
+"f": 21262,
+"n": "Rivet Zoey Mid Century Modern Tripod Living Room Floor Lamp With Light Bulb and "
+},
+{
+"id": "colgante-1",
+"src": "abo",
+"ref": "B07376VCCS",
+"path": "S/B07376VCCS.glb",
+"dims": [
+0.86,
+0.87,
+0.3
+],
+"f": 16416,
+"n": "Amazon Brand – Rivet Eclipse Mid Century Modern 5-Globe Hanging Ceiling Pendant "
+},
+{
+"id": "colgante-2",
+"src": "abo",
+"ref": "B0825CLV7M",
+"path": "M/B0825CLV7M.glb",
+"dims": [
+0.13,
+1.8,
+0.13
+],
+"f": 19692,
+"n": "Amazon Brand – Rivet Scandinavian Blonde-Wood Single-Light Adjustable Pendant, L"
+},
+{
+"id": "colgante-3",
+"src": "abo",
+"ref": "B07B4SC6SS",
+"path": "S/B07B4SC6SS.glb",
+"dims": [
+0.68,
+0.74,
+0.64
+],
+"f": 25734,
+"n": "Amazon Brand – Rivet Mid-Century Modern 6-Light Ceiling Pendant Chandelier Fixtu"
+},
+{
+"id": "aplique-1",
+"src": "abo",
+"ref": "B07MF1S1WL",
+"path": "L/B07MF1S1WL.glb",
+"dims": [
+0.22,
+0.38,
+0.35
+],
+"f": 16878,
+"n": "Amazon Brand – Ravenna Home Adjustable Shaded Wall Sconce with LED Light Bulb, 1"
+},
+{
+"id": "aplique-2",
+"src": "abo",
+"ref": "B07HKF28KS",
+"path": "S/B07HKF28KS.glb",
+"dims": [
+0.21,
+0.7,
+0.72
+],
+"f": 13836,
+"n": "Amazon Brand – Rivet Mid-Century Swiveling Wall Sconce with Bulb, 11\"H, Black an"
+},
+{
+"id": "escritorio-1",
+"src": "abo",
+"ref": "B075ZBVZST",
+"path": "T/B075ZBVZST.glb",
+"dims": [
+1.26,
+0.8,
+0.49
+],
+"f": 8426,
+"n": "Amazon Brand – Rivet Mid-Century Curved Wood Table Home Office Computer Desk, 48"
+},
+{
+"id": "escritorio-2",
+"src": "abo",
+"ref": "B07QGFS4JC",
+"path": "C/B07QGFS4JC.glb",
+"dims": [
+1.07,
+0.75,
+0.66
+],
+"f": 2924,
+"n": "Amazon Brand – Rivet Mid-Century Desk, 42\"W, Warm Brown Wood with Veneer"
+},
+{
+"id": "escritorio-3",
+"src": "abo",
+"ref": "B07MQF767T",
+"path": "T/B07MQF767T.glb",
+"dims": [
+1.06,
+0.78,
+0.5
+],
+"f": 4560,
+"n": "Amazon Brand – Ravenna Home Transitional Desk 42\"W, Black"
+},
+{
+"id": "escritorio-4",
+"src": "abo",
+"ref": "B082DFL4JW",
+"path": "W/B082DFL4JW.glb",
+"dims": [
+1.02,
+0.76,
+0.47
+],
+"f": 30876,
+"n": "Amazon Brand – Rivet Avery Industrial Home Office Writing Desk with Metal Base, "
+},
+{
+"id": "escritorio-5",
+"src": "abo",
+"ref": "B07QHKQLBH",
+"path": "H/B07QHKQLBH.glb",
+"dims": [
+1.12,
+0.76,
+0.51
+],
+"f": 3912,
+"n": "Amazon Brand – Ravenna Home Classic Two-Drawer Desk, 44\"W, Walnut"
+},
+{
+"id": "centro-1",
+"src": "abo",
+"ref": "B07QNWMF2M",
+"path": "M/B07QNWMF2M.glb",
+"dims": [
+0.8,
+0.45,
+0.8
+],
+"f": 10976,
+"n": "Amazon Brand - Movian Rome Coffee Table"
+},
+{
+"id": "centro-2",
+"src": "abo",
+"ref": "B074KLRCPW",
+"path": "W/B074KLRCPW.glb",
+"dims": [
+0.91,
+0.47,
+0.91
+],
+"f": 39240,
+"n": "Amazon Brand – Rivet Modern Round Glass and Gold Coffee Table, 36\"W, Gold Finish"
+},
+{
+"id": "centro-3",
+"src": "abo",
+"ref": "B07QNWN1NZ",
+"path": "Z/B07QNWN1NZ.glb",
+"dims": [
+0.8,
+0.45,
+0.8
+],
+"f": 26382,
+"n": "Amazon Brand - Movian Rome Coffee Table"
+},
+{
+"id": "centro-4",
+"src": "abo",
+"ref": "B07HSMYP14",
+"path": "4/B07HSMYP14.glb",
+"dims": [
+1.11,
+0.49,
+0.97
+],
+"f": 696,
+"n": "Amazon Brand – Rivet Geometric Elm Wood Coffee Table, 43\"W, Dark Grey Finish"
+},
+{
+"id": "centro-5",
+"src": "abo",
+"ref": "B07HSG8DPR",
+"path": "R/B07HSG8DPR.glb",
+"dims": [
+1.26,
+0.52,
+1.26
+],
+"f": 1336,
+"n": "Amazon Brand – Stone & Beam Industrial Round Coffee Table, 48\"W, Wood & Dark Met"
+},
+{
+"id": "centro-6",
+"src": "abo",
+"ref": "B07HSKV2QT",
+"path": "T/B07HSKV2QT.glb",
+"dims": [
+1.09,
+0.35,
+0.64
+],
+"f": 6092,
+"n": "Amazon Brand – Rivet Stevens Modern Storage Coffee Table, 47.24\"W, Brushed Tundr"
+},
+{
+"id": "auxiliar-1",
+"src": "abo",
+"ref": "B0861YKM8S",
+"path": "S/B0861YKM8S.glb",
+"dims": [
+0.4,
+0.61,
+0.4
+],
+"f": 28860,
+"n": "UMI. by Amazon Gold Sofa Side Table C Shaped Table Nightstand Modern with Metal "
+},
+{
+"id": "auxiliar-2",
+"src": "abo",
+"ref": "B074KN35MV",
+"path": "V/B074KN35MV.glb",
+"dims": [
+0.39,
+0.58,
+0.39
+],
+"f": 18980,
+"n": "Amazon Brand – Rivet Geometric Modern Glass and Metal Side End Table Stand, 15.6"
+},
+{
+"id": "auxiliar-3",
+"src": "abo",
+"ref": "B07W5648MH",
+"path": "H/B07W5648MH.glb",
+"dims": [
+0.4,
+0.61,
+0.4
+],
+"f": 26272,
+"n": "Amazon Brand - Rivet Round End/Side Table with 2 Shelves, 40 x 40 x 61 cm, Pine "
+},
+{
+"id": "auxiliar-4",
+"src": "abo",
+"ref": "B07QJLWJMC",
+"path": "C/B07QJLWJMC.glb",
+"dims": [
+0.5,
+0.56,
+0.5
+],
+"f": 25504,
+"n": "Amazon Brand – Stone & Beam Industrial Side Table with Metal Base, 19.69\"W, Gold"
+},
+{
+"id": "comedor-1",
+"src": "abo",
+"ref": "B07B78LZQC",
+"path": "C/B07B78LZQC.glb",
+"dims": [
+1.05,
+0.76,
+1.05
+],
+"f": 9790,
+"n": "Amazon Brand – Rivet Ian Modern Wood Round Dining Room Kitchen Table, 42\"W, Brow"
+},
+{
+"id": "comedor-2",
+"src": "abo",
+"ref": "B07B78G4QH",
+"path": "H/B07B78G4QH.glb",
+"dims": [
+1.32,
+0.76,
+1.32
+],
+"f": 5708,
+"n": "Amazon Brand – Stone & Beam Jon Casual Farmhouse Wood Dining Table, 54\"-72\"W, Bi"
+},
+{
+"id": "comedor-3",
+"src": "abo",
+"ref": "B075Z9QB8P",
+"path": "P/B075Z9QB8P.glb",
+"dims": [
+2.2,
+0.76,
+1.0
+],
+"f": 6908,
+"n": "Amazon Brand – Rivet Rustic Industrial Wood and Metal Dining Room Kitchen Table,"
+},
+{
+"id": "taburete-1",
+"src": "abo",
+"ref": "B07MHMJD1P",
+"path": "P/B07MHMJD1P.glb",
+"dims": [
+0.33,
+0.39,
+0.32
+],
+"f": 41808,
+"n": "Amazon Brand – Ravenna Home Moroccan-Pattern Ceramic Garden Stool or Side Table,"
+},
+{
+"id": "taburete-2",
+"src": "abo",
+"ref": "B07MBFDJT2",
+"path": "2/B07MBFDJT2.glb",
+"dims": [
+0.35,
+0.39,
+0.35
+],
+"f": 79784,
+"n": "Amazon Brand – Ravenna Home Clover-Pattern Ceramic Garden Stool or Side Table, 1"
+},
+{
+"id": "espejo-1",
+"src": "abo",
+"ref": "B073WGQBPV",
+"path": "V/B073WGQBPV.glb",
+"dims": [
+0.42,
+0.57,
+0.04
+],
+"f": 10674,
+"n": "Amazon Brand – Rivet Modern Metal Lattice-Work Octagonal Hanging Wall Mirror 22."
+},
+{
+"id": "espejo-2",
+"src": "abo",
+"ref": "B07255WMBH",
+"path": "H/B07255WMBH.glb",
+"dims": [
+0.81,
+2.03,
+0.03
+],
+"f": 324,
+"n": "Stone & Beam Classic Rectangular Flat Frame Mirror, 80\"H, Gold Finish"
+},
+{
+"id": "espejo-3",
+"src": "abo",
+"ref": "B07RTZ4BWK",
+"path": "K/B07RTZ4BWK.glb",
+"dims": [
+0.51,
+0.71,
+0.04
+],
+"f": 12880,
+"n": "Amazon Basics Rectangular Wall Mirror - 20\" x 28\", Standard Trim, Brass"
+},
+{
+"id": "espejo-4",
+"src": "abo",
+"ref": "B084HVB133",
+"path": "3/B084HVB133.glb",
+"dims": [
+0.51,
+0.6,
+0.05
+],
+"f": 9536,
+"n": "Amazon Brand – Rivet Modern Geometric Framed Hanging Mirror, 23.75\"H, Brass"
+},
+{
+"id": "espejo-5",
+"src": "abo",
+"ref": "B07HSLG6XK",
+"path": "K/B07HSLG6XK.glb",
+"dims": [
+0.81,
+0.81,
+0.16
+],
+"f": 3468,
+"n": "Amazon Brand – Rivet Rustic Mirror Wall Shelf, 24\"H, White"
+},
+{
+"id": "espejo-6",
+"src": "abo",
+"ref": "B073WGMTB8",
+"path": "8/B073WGMTB8.glb",
+"dims": [
+0.47,
+0.47,
+0.05
+],
+"f": 16112,
+"n": "Amazon Brand – Rivet Rotating Metal Hanging Wall Mirror, 18.25 Inch Height, Gold"
+},
+{
+"id": "jarron-1",
+"src": "abo",
+"ref": "B078JGYJTG",
+"path": "G/B078JGYJTG.glb",
+"dims": [
+0.14,
+0.3,
+0.14
+],
+"f": 27648,
+"n": "Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 11.75 Inch, "
+},
+{
+"id": "jarron-2",
+"src": "abo",
+"ref": "B07B8NVHX1",
+"path": "1/B07B8NVHX1.glb",
+"dims": [
+0.11,
+0.2,
+0.11
+],
+"f": 3456,
+"n": "Amazon Brand – Stone & Beam Modern Ombre Stoneware Home Decor Flower Vase - 8 In"
+},
+{
+"id": "jarron-3",
+"src": "abo",
+"ref": "B075HXJPW6",
+"path": "6/B075HXJPW6.glb",
+"dims": [
+0.13,
+0.17,
+0.13
+],
+"f": 11040,
+"n": "Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase With Geometric"
+},
+{
+"id": "jarron-4",
+"src": "abo",
+"ref": "B0831PPZY6",
+"path": "6/B0831PPZY6.glb",
+"dims": [
+0.31,
+0.25,
+0.12
+],
+"f": 24880,
+"n": "Amazon Brand – Rivet Modern Totem Stoneware Vases, Set of 3, Black"
+},
+{
+"id": "jarron-5",
+"src": "abo",
+"ref": "B07QHL6PLF",
+"path": "F/B07QHL6PLF.glb",
+"dims": [
+0.16,
+0.32,
+0.16
+],
+"f": 13320,
+"n": "Amazon Brand – Stone & Beam Modern Stoneware Vase, 13.78\"H, Dark Blue and Sand"
+},
+{
+"id": "jarron-6",
+"src": "abo",
+"ref": "B078JJDPR2",
+"path": "2/B078JJDPR2.glb",
+"dims": [
+0.11,
+0.19,
+0.11
+],
+"f": 8000,
+"n": "Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 7 Inch, Teal"
+},
+{
+"id": "jarron-7",
+"src": "abo",
+"ref": "B078JGRLCJ",
+"path": "J/B078JGRLCJ.glb",
+"dims": [
+0.15,
+0.13,
+0.15
+],
+"f": 7440,
+"n": "Amazon Brand – Rivet Mid Century Modern Round Ceramic Home Decor Flower Vase - 5"
+},
+{
+"id": "jarron-8",
+"src": "abo",
+"ref": "B075HWDT12",
+"path": "2/B075HWDT12.glb",
+"dims": [
+0.13,
+0.17,
+0.13
+],
+"f": 4720,
+"n": "Amazon Brand – Stone & Beam Modern Oval Pattern Decorative Stoneware Vase, 6.6 I"
+},
+{
+"id": "jarron-9",
+"src": "abo",
+"ref": "B075HWDT2Z",
+"path": "Z/B075HWDT2Z.glb",
+"dims": [
+0.17,
+0.33,
+0.17
+],
+"f": 34672,
+"n": "Amazon Brand – Rivet Modern Geometric Pattern Decorative Stoneware Vase, Large C"
+},
+{
+"id": "maceta-1",
+"src": "abo",
+"ref": "B07HSJKY8H",
+"path": "H/B07HSJKY8H.glb",
+"dims": [
+0.35,
+0.5,
+0.35
+],
+"f": 41312,
+"n": "Amazon Brand – Rivet planters"
+},
+{
+"id": "maceta-2",
+"src": "abo",
+"ref": "B07HSGPBPR",
+"path": "R/B07HSGPBPR.glb",
+"dims": [
+0.42,
+0.67,
+0.42
+],
+"f": 5768,
+"n": "Amazon Brand – Rivet Surrey Modern Ceramic Planter Pot with Wood Plant Stand, 17"
+},
+{
+"id": "maceta-3",
+"src": "abo",
+"ref": "B07CBP4FG7",
+"path": "7/B07CBP4FG7.glb",
+"dims": [
+0.33,
+0.42,
+0.31
+],
+"f": 4736,
+"n": "Amazon Brand – Rivet Mid-Century Ceramic Planter with Stand, 17\"H, White"
+},
+{
+"id": "maceta-4",
+"src": "abo",
+"ref": "B0831P1J17",
+"path": "7/B0831P1J17.glb",
+"dims": [
+0.36,
+0.42,
+0.36
+],
+"f": 5920,
+"n": "Amazon Brand – Rivet Terrazzo Planter with Wood Stand, 16.5\"H, Black"
+},
+{
+"id": "reloj-1",
+"src": "abo",
+"ref": "B07B8P1SB7",
+"path": "7/B07B8P1SB7.glb",
+"dims": [
+0.31,
+0.31,
+0.03
+],
+"f": 11436,
+"n": "Amazon Brand – Rivet Modern Minamalist Wood-Face Clock, 12\"H, Natural"
+},
+{
+"id": "reloj-2",
+"src": "abo",
+"ref": "B07B8PXTVL",
+"path": "L/B07B8PXTVL.glb",
+"dims": [
+0.6,
+0.6,
+0.03
+],
+"f": 5286,
+"n": "Amazon Brand – Stone & Beam Round Battery Operated Vintage Decorative Wall Clock"
+},
+{
+"id": "banco-1",
+"src": "abo",
+"ref": "B075QDV39B",
+"path": "B/B075QDV39B.glb",
+"dims": [
+1.47,
+0.48,
+0.46
+],
+"f": 39292,
+"n": "Amazon Brand – Rivet Glam Tufted Seat Upholstered Bench with Gold Legs , 58\"L, G"
+},
+{
+"id": "banco-2",
+"src": "abo",
+"ref": "B07F2X89KT",
+"path": "T/B07F2X89KT.glb",
+"dims": [
+0.89,
+0.45,
+0.5
+],
+"f": 17854,
+"n": "Amazon Brand – Ravenna Home Barrow Nailhead Storage Ottoman Bench, 35.5\"W"
+},
+{
+"id": "banco-3",
+"src": "abo",
+"ref": "B0871DCPSZ",
+"path": "Z/B0871DCPSZ.glb",
+"dims": [
+0.9,
+0.43,
+0.42
+],
+"f": 20240,
+"n": "AmazonBasics 35.5\"L Storage Bench Ottoman, Beige"
+},
+{
+"id": "banco-4",
+"src": "abo",
+"ref": "B07DB8V5PB",
+"path": "B/B07DB8V5PB.glb",
+"dims": [
+0.89,
+0.45,
+0.5
+],
+"f": 11454,
+"n": "Amazon Brand – Ravenna Home Barrow Nailhead Storage Ottoman Bench, 35.5\"W, Light"
+},
+{
+"id": "puf-1",
+"src": "abo",
+"ref": "B07QBMQPWG",
+"path": "G/B07QBMQPWG.glb",
+"dims": [
+0.61,
+0.43,
+0.61
+],
+"f": 5456,
+"n": "Amazon Brand – Rivet Tompkins Contemporary Foam-Padded Fabric Ottoman, 24\"W, Sla"
+},
+{
+"id": "puf-2",
+"src": "abo",
+"ref": "B07DBFQ4CT",
+"path": "T/B07DBFQ4CT.glb",
+"dims": [
+0.85,
+0.49,
+0.85
+],
+"f": 21808,
+"n": "Ravenna Home Larry Contemporary Tufted Round Ottoman, 33.46\"W, Beige"
+},
+{
+"id": "barra-1",
+"src": "abo",
+"ref": "B07QDNRB9M",
+"path": "M/B07QDNRB9M.glb",
+"dims": [
+0.48,
+0.99,
+0.56
+],
+"f": 26396,
+"n": "Amazon Brand – Stone & Beam Alaina Contemporary High-Back Swivel Seat Counter St"
+},
+{
+"id": "barra-2",
+"src": "abo",
+"ref": "B07HSDPS5H",
+"path": "H/B07HSDPS5H.glb",
+"dims": [
+0.54,
+0.94,
+0.52
+],
+"f": 13396,
+"n": "Amazon Brand – Rivet Whit Contemporary Upholstered Counter Height Stool with Gol"
+},
+{
+"id": "barra-3",
+"src": "abo",
+"ref": "B07B7BRXDH",
+"path": "H/B07B7BRXDH.glb",
+"dims": [
+0.49,
+1.07,
+0.57
+],
+"f": 24060,
+"n": "Amazon Brand – Stone & Beam Alaina Contemporary High-Back Swivel Seat Bar Stool,"
+},
+{
+"id": "cojin-1",
+"src": "abo",
+"ref": "B079V969Z7",
+"path": "7/B079V969Z7.glb",
+"dims": [
+0.45,
+0.45,
+0.24
+],
+"f": 6144,
+"n": "Amazon Brand – Rivet Modern Metallic Velvet Decorative Throw Pillow, Soft and Lu"
+},
+{
+"id": "cojin-2",
+"src": "abo",
+"ref": "B07JM1ZP24",
+"path": "4/B07JM1ZP24.glb",
+"dims": [
+0.6,
+0.31,
+0.15
+],
+"f": 22400,
+"n": "Amazon Brand – Rivet Modern Geometric Throw Pillow - 12 x 24 Inch, Blue"
+},
+{
+"id": "cojin-3",
+"src": "abo",
+"ref": "B074VM1TLP",
+"path": "P/B074VM1TLP.glb",
+"dims": [
+0.63,
+0.34,
+0.21
+],
+"f": 8396,
+"n": "Amazon Brand – Rivet Velvet Texture Striated Decorative Throw Pillow, 12\" x 24\","
+},
+{
+"id": "cojin-4",
+"src": "abo",
+"ref": "B07JLSP8TR",
+"path": "R/B07JLSP8TR.glb",
+"dims": [
+0.43,
+0.43,
+0.2
+],
+"f": 19456,
+"n": "Amazon Brand – Rivet Contemporary Corduroy & Velvet Throw Pillow, 17\"H x 17\"L, B"
+},
+{
+"id": "cojin-5",
+"src": "abo",
+"ref": "B07JLZJ93D",
+"path": "D/B07JLZJ93D.glb",
+"dims": [
+0.61,
+0.31,
+0.16
+],
+"f": 10240,
+"n": "Amazon Brand – Rivet Contemporary Corduroy & Velvet Throw Pillow, 24\"W x 12\"H, B"
+},
+{
+"id": "cojin-6",
+"src": "abo",
+"ref": "B07C8WMV19",
+"path": "9/B07C8WMV19.glb",
+"dims": [
+0.53,
+0.52,
+0.22
+],
+"f": 85262,
+"n": "Amazon Brand – Stone & Beam Modern Soft Faux Fur Throw Pillow - 20 x 20 Inch, Gr"
+},
+{
+"id": "cojin-7",
+"src": "abo",
+"ref": "B079TXJXVX",
+"path": "X/B079TXJXVX.glb",
+"dims": [
+0.48,
+0.48,
+0.16
+],
+"f": 4608,
+"n": "Amazon Brand – Rivet Mid-Century Geo Print Cotton Decorative Throw Pillow, Soft "
+},
+{
+"id": "cojin-8",
+"src": "abo",
+"ref": "B07ML7JSH1",
+"path": "1/B07ML7JSH1.glb",
+"dims": [
+0.52,
+0.51,
+0.17
+],
+"f": 10240,
+"n": "Amazon Brand – Ravenna Home Classic Paisley Throw Pillow - 17 x 17 Inch, Grey"
+},
+{
+"id": "alfombra-1",
+"src": "abo",
+"ref": "B071J4VYGH",
+"path": "H/B071J4VYGH.glb",
+"dims": [
+3.04,
+0.02,
+2.46
+],
+"f": 1776,
+"n": "Amazon Brand – Rivet Modern Wave Cosmopolitan Area Rug, 8 x 10 Foot, Moss"
+},
+{
+"id": "alfombra-2",
+"src": "abo",
+"ref": "B07B4SDZ7T",
+"path": "T/B07B4SDZ7T.glb",
+"dims": [
+3.96,
+0.01,
+2.89
+],
+"f": 1400,
+"n": "Amazon Brand – Rivet Contemporary Chevron Rug, 13' x 9' 6\", Grey"
+},
+{
+"id": "alfombra-3",
+"src": "abo",
+"ref": "B072PXBV55",
+"path": "5/B072PXBV55.glb",
+"dims": [
+2.95,
+0.01,
+2.35
+],
+"f": 3072,
+"n": "Amazon Brand – Rivet Modern Zebra Print Rug, 7'6\" x 9'6\", Grey"
+},
+{
+"id": "alfombra-4",
+"src": "abo",
+"ref": "B075Z9KY9D",
+"path": "D/B075Z9KY9D.glb",
+"dims": [
+3.29,
+0.01,
+2.34
+],
+"f": 12152,
+"n": "Amazon Brand – Stone & Beam Floral Kaleidoscope Traditional Area Rug, 7'10\" x 10"
+},
+{
+"id": "alfombra-5",
+"src": "abo",
+"ref": "B07HSH1VF6",
+"path": "6/B07HSH1VF6.glb",
+"dims": [
+3.33,
+0.03,
+2.43
+],
+"f": 2288,
+"n": "Amazon Brand – Rivet Contemporary Area Rug, 8 x 11 Foot, Grey and Taupe"
+},
+{
+"id": "alfombra-6",
+"src": "abo",
+"ref": "B0735SLC3T",
+"path": "T/B0735SLC3T.glb",
+"dims": [
+3.04,
+0.01,
+2.44
+],
+"f": 12772,
+"n": "Amazon Brand – Stone & Beam Heidi Floral Farmhouse Wool Area Rug, 8 x 10 Foot, B"
+},
+{
+"id": "alfombra-7",
+"src": "abo",
+"ref": "B07B4WKQHJ",
+"path": "J/B07B4WKQHJ.glb",
+"dims": [
+3.24,
+0.05,
+2.47
+],
+"f": 9472,
+"n": "Amazon Brand – Rivet Contemporary Striated Jute Area Rug, 10' 6\" x 8', Off White"
+},
+{
+"id": "alfombra-8",
+"src": "abo",
+"ref": "B07B4SDLJM",
+"path": "M/B07B4SDLJM.glb",
+"dims": [
+3.2,
+0.05,
+2.43
+],
+"f": 9472,
+"n": "Amazon Brand – Rivet Contemporary Striated Jute Area Rug, 10' 6\" x 8', Oatmeal"
+},
+{
+"id": "alfombra-9",
+"src": "abo",
+"ref": "B07HSH9W9Y",
+"path": "Y/B07HSH9W9Y.glb",
+"dims": [
+2.38,
+0.01,
+2.38
+],
+"f": 784,
+"n": "Stone & Beam Rug, 7'10\" Round, Gray, Orange, Multicolor"
+},
+{
+"id": "alfombra-10",
+"src": "abo",
+"ref": "B07QFB4HW7",
+"path": "7/B07QFB4HW7.glb",
+"dims": [
+2.96,
+0.02,
+2.35
+],
+"f": 1654,
+"n": "Ravenna Home Floral Medallion Tiled Rug, 7'10\" x 9'10\", Cerulean Blue with Ivory"
+},
+{
+"id": "alfombra-11",
+"src": "abo",
+"ref": "B075ZDXF57",
+"path": "7/B075ZDXF57.glb",
+"dims": [
+2.92,
+0.02,
+2.04
+],
+"f": 2076,
+"n": "Amazon Brand – Stone & Beam Old World Area Rug, 6' 7\" x 9' 6\", Blue and Orange"
+},
+{
+"id": "alfombra-12",
+"src": "abo",
+"ref": "B075ZBJL11",
+"path": "1/B075ZBJL11.glb",
+"dims": [
+4.09,
+0.02,
+3.0
+],
+"f": 432,
+"n": "Amazon Brand – Rivet Motion Modern Patterned Wool Area Rug, 5' x 7' 6\", Charcoal"
+},
+{
+"id": "cuadro-1",
+"src": "abo",
+"ref": "B073P54PYL",
+"path": "L/B073P54PYL.glb",
+"dims": [
+0.77,
+0.77,
+0.04
+],
+"f": 188,
+"n": "Amazon Brand – Rivet Modern Gold Pyramid Triangle Print Wall Art, 30\" x 30\", Bla"
+},
+{
+"id": "cuadro-2",
+"src": "abo",
+"ref": "B075HRFFTJ",
+"path": "J/B075HRFFTJ.glb",
+"dims": [
+0.44,
+0.58,
+0.04
+],
+"f": 516,
+"n": "Amazon Brand – Rivet Abstract Purple Clouds with Gold Leaf Accent on Canvas Wall"
+},
+{
+"id": "cuadro-3",
+"src": "abo",
+"ref": "B073P1BJRJ",
+"path": "J/B073P1BJRJ.glb",
+"dims": [
+1.52,
+1.02,
+0.06
+],
+"f": 13274,
+"n": "Amazon Brand – Rivet Blue Ocean Waves Print on Canvas, 60\" x 40\""
+},
+{
+"id": "cuadro-4",
+"src": "abo",
+"ref": "B07HSM7RHS",
+"path": "S/B07HSM7RHS.glb",
+"dims": [
+0.94,
+0.64,
+0.06
+],
+"f": 252,
+"n": "Amazon Brand – Stone & Beam Framed Modern Blue Pine Forest Landscape Wall Art De"
+},
+{
+"id": "cuadro-5",
+"src": "abo",
+"ref": "B073P5FLXP",
+"path": "P/B073P5FLXP.glb",
+"dims": [
+0.51,
+0.51,
+0.04
+],
+"f": 196,
+"n": "Amazon Brand – Rivet Modern Black and White Map of New York City, Black Frame, 2"
+},
+{
+"id": "cuadro-6",
+"src": "abo",
+"ref": "B073P1HZPF",
+"path": "F/B073P1HZPF.glb",
+"dims": [
+0.41,
+0.41,
+0.04
+],
+"f": 23676,
+"n": "Amazon Brand – Rivet Side View Black, White and Gold Floral Canvas Print Wall Ar"
+},
+{
+"id": "cuadro-7",
+"src": "abo",
+"ref": "B07HSJXXZW",
+"path": "W/B07HSJXXZW.glb",
+"dims": [
+0.61,
+0.61,
+0.04
+],
+"f": 804,
+"n": "Amazon Brand – Rivet Contemporary Print with Sand Texture Wall Art Decor on Canv"
+},
+{
+"id": "cuadro-8",
+"src": "abo",
+"ref": "B073P1H6CG",
+"path": "G/B073P1H6CG.glb",
+"dims": [
+0.41,
+0.61,
+0.04
+],
+"f": 16232,
+"n": "Amazon Brand – Rivet Black and White Abstract Canvas Print, 16\" x 24\""
+},
+{
+"id": "cuadro-9",
+"src": "abo",
+"ref": "B073NZT5CF",
+"path": "F/B073NZT5CF.glb",
+"dims": [
+1.09,
+1.09,
+0.05
+],
+"f": 1712,
+"n": "Amazon Brand – Stone & Beam Abstract Grey and Gold Print on Canvas Wall Art, 43\""
+},
+{
+"id": "cuadro-10",
+"src": "abo",
+"ref": "B07HSGGG51",
+"path": "1/B07HSGGG51.glb",
+"dims": [
+0.89,
+0.89,
+0.04
+],
+"f": 468,
+"n": "Amazon Brand – Rivet Contemporary Print with Gold Leaf Wall Art Decor on Canvas "
+},
+{
+"id": "cuadro-11",
+"src": "abo",
+"ref": "B073P5Y9HB",
+"path": "B/B073P5Y9HB.glb",
+"dims": [
+1.28,
+1.28,
+0.1
+],
+"f": 196,
+"n": "Amazon Brand – Rivet Modern Black and White Map of New York City, Gold Frame, 20"
+},
+{
+"id": "cuadro-12",
+"src": "abo",
+"ref": "B07HSJN2GW",
+"path": "W/B07HSJN2GW.glb",
+"dims": [
+0.61,
+0.91,
+0.04
+],
+"f": 1104,
+"n": "Amazon Brand – Rivet Contemporary Print with Gold Leaf Wall Artwork Decor on Can"
+},
+{
+"id": "cuadro-13",
+"src": "abo",
+"ref": "B073P17RSQ",
+"path": "Q/B073P17RSQ.glb",
+"dims": [
+0.81,
+1.07,
+0.03
+],
+"f": 380,
+"n": "Amazon Brand – Rivet Spanned Red, Green and Gold Feathers in Dark Gray Frame Wal"
+},
+{
+"id": "cuadro-14",
+"src": "abo",
+"ref": "B073P1KFX5",
+"path": "5/B073P1KFX5.glb",
+"dims": [
+0.35,
+0.35,
+0.03
+],
+"f": 780,
+"n": "Amazon Brand – Rivet Modern Print Wall Art of Blue Geode Detail in Silver Frame,"
+},
+{
+"id": "cuadro-15",
+"src": "abo",
+"ref": "B075HWJ48Z",
+"path": "Z/B075HWJ48Z.glb",
+"dims": [
+0.61,
+0.91,
+0.06
+],
+"f": 188,
+"n": "Amazon Brand – Rivet Mid Century Modern Geometric Abstract Mt. Ranier Wall Art D"
+},
+{
+"id": "cuadro-16",
+"src": "abo",
+"ref": "B07HSLQY4L",
+"path": "L/B07HSLQY4L.glb",
+"dims": [
+0.61,
+0.91,
+0.02
+],
+"f": 804,
+"n": "Amazon Brand – Rivet Contemporary Print with Gold Leaf Wall Art Decor on Canvas "
+},
+{
+"id": "banera-1",
+"src": "obj",
+"ref": "dcd691724f6b4d29a6d16def24d14e6e",
+"path": "glbs/000-112/dcd691724f6b4d29a6d16def24d14e6e.glb",
+"n": "1 dcd691724f6b4d29a6d16def24d14e6e OBJ Angelo Freestanding Bath | tissinouk | CC Attribution | 3028 0 74"
+},
+{
+"id": "banera-2",
+"src": "obj",
+"ref": "f1b05ddf1b634481903e353d41b6a654",
+"path": "glbs/000-141/f1b05ddf1b634481903e353d41b6a654.glb",
+"n": "3 f1b05ddf1b634481903e353d41b6a654 OBJ Bathroom | Vladyslav Holhanov | CC Attribution | 53612 5 150"
+},
+{
+"id": "banera-3",
+"src": "obj",
+"ref": "f05a25da4b2c4e8d889db888cd3b2efe",
+"path": "glbs/000-066/f05a25da4b2c4e8d889db888cd3b2efe.glb",
+"n": "13 f05a25da4b2c4e8d889db888cd3b2efe OBJ Selena Plus bath - Rock Design | rockdesign.eu | CC Attribution | 89564 0 0"
+},
+{
+"id": "banera-4",
+"src": "obj",
+"ref": "674b6c07743e4f569d4b745949d1a0f1",
+"path": "glbs/000-137/674b6c07743e4f569d4b745949d1a0f1.glb",
+"n": "12 674b6c07743e4f569d4b745949d1a0f1 OBJ Bath | Henry VIII | CC Attribution | 5146 5 147"
+},
+{
+"id": "inodoro-1",
+"src": "obj",
+"ref": "dfc3c0d86d1b462797f6ca2e8f67f7f5",
+"path": "glbs/000-049/dfc3c0d86d1b462797f6ca2e8f67f7f5.glb",
+"n": "34 dfc3c0d86d1b462797f6ca2e8f67f7f5 OBJ Parva Close Coupled Toilet Push Button Flush | Yaiyeondurising | CC Attribution-ShareAlike | 29552 0 5"
+},
+{
+"id": "inodoro-2",
+"src": "obj",
+"ref": "bd0f8d2bfba24376bec2b827a0cbbabe",
+"path": "glbs/000-030/bd0f8d2bfba24376bec2b827a0cbbabe.glb",
+"n": "41 bd0f8d2bfba24376bec2b827a0cbbabe OBJ CWLCCST1-6DT01 Ld | trendforward | CC Attribution-NonCommercial | 21910 0 5"
+},
+{
+"id": "inodoro-3",
+"src": "obj",
+"ref": "d52be89d681e4d669e3c7f0397de470f",
+"path": "glbs/000-118/d52be89d681e4d669e3c7f0397de470f.glb",
+"n": "37 d52be89d681e4d669e3c7f0397de470f OBJ Flush toilet | Biomonger | CC Attribution | 7544 0 4"
+},
+{
+"id": "grifo-1",
+"src": "obj",
+"ref": "c9381ca85e454d418c0e923a94003dcc",
+"path": "glbs/000-032/c9381ca85e454d418c0e923a94003dcc.glb",
+"n": "10 c9381ca85e454d418c0e923a94003dcc OBJ Faucet open | hemantcbr | CC Attribution | 16768 0 1"
+},
+{
+"id": "grifo-2",
+"src": "obj",
+"ref": "464674e86cde4284bc2314ee87bd33fd",
+"path": "glbs/000-075/464674e86cde4284bc2314ee87bd33fd.glb",
+"n": "15 464674e86cde4284bc2314ee87bd33fd OBJ FBR1D1Y5-0GT0383 EHM WT- OHM BASIN 100211631 | trendforward | CC Attribution-NonCommercial | 27780 0 0"
+},
+{
+"id": "grifo-3",
+"src": "obj",
+"ref": "2345e56662504ece977525901a593b43",
+"path": "glbs/000-054/2345e56662504ece977525901a593b43.glb",
+"n": "8 2345e56662504ece977525901a593b43 OBJ Grohe G-32901001 | trendforward | CC Attribution | 9790 0 0"
+},
+{
+"id": "grifo-4",
+"src": "obj",
+"ref": "10778fa3aaa2462c96b5ec6aac50a80a",
+"path": "glbs/000-036/10778fa3aaa2462c96b5ec6aac50a80a.glb",
+"n": "17 10778fa3aaa2462c96b5ec6aac50a80a OBJ Grohe G-36269000 | trendforward | CC Attribution | 4082 0 0"
+},
+{
+"id": "bata",
+"src": "obj",
+"ref": "26640d041edf4570b396c555efd4f818",
+"path": "glbs/000-066/26640d041edf4570b396c555efd4f818.glb",
+"n": "40 26640d041edf4570b396c555efd4f818 OBJ Silk Dress | Effigy | CC Attribution | 32954 3 96"
+},
+{
+"id": "arana-1",
+"src": "obj",
+"ref": "9cb7beb4f12c4127b8975e18fa51fd6c",
+"path": "glbs/000-098/9cb7beb4f12c4127b8975e18fa51fd6c.glb",
+"n": "10 9cb7beb4f12c4127b8975e18fa51fd6c OBJ Gracie | Homak | CC Attribution | 144488 0 1"
+},
+{
+"id": "arana-2",
+"src": "obj",
+"ref": "ad72c5fc3e0146cbba7f51bb955ca195",
+"path": "glbs/000-076/ad72c5fc3e0146cbba7f51bb955ca195.glb",
+"n": "7 ad72c5fc3e0146cbba7f51bb955ca195 OBJ Люстра подвесная Favourite | fedomo.ru | CC Attribution | 465800 0 1"
+},
+{
+"id": "arana-3",
+"src": "obj",
+"ref": "507bd3d84b964ef18ba9a608e2a168d0",
+"path": "glbs/000-022/507bd3d84b964ef18ba9a608e2a168d0.glb",
+"n": "13 507bd3d84b964ef18ba9a608e2a168d0 OBJ Favourite 2619-37P | Lu.ru | CC Attribution | 513772 2 2"
+},
+{
+"id": "maleta-1",
+"src": "obj",
+"ref": "1758ad5207d943d597db8ff2b21bf827",
+"path": "glbs/000-068/1758ad5207d943d597db8ff2b21bf827.glb",
+"n": "25 1758ad5207d943d597db8ff2b21bf827 OBJ Hard Trolley Bag With Adjustable Handle | adrian saputra | CC Attribution | 124964 0 293"
+},
+{
+"id": "maleta-2",
+"src": "obj",
+"ref": "f24171aefcbe4541afa1e3d958366f7d",
+"path": "glbs/000-079/f24171aefcbe4541afa1e3d958366f7d.glb",
+"n": "27 f24171aefcbe4541afa1e3d958366f7d OBJ suitcase | ioannapnl | CC Attribution | 28116 1 95"
+},
+{
+"id": "maleta-3",
+"src": "obj",
+"ref": "bb7e31d730814e97b882bee710535b12",
+"path": "glbs/000-008/bb7e31d730814e97b882bee710535b12.glb",
+"n": "26 bb7e31d730814e97b882bee710535b12 OBJ Wahana's Luggage | Naufal Rafi'uddin | CC Attribution | 28144 2 46"
+},
+{
+"id": "maleta-4",
+"src": "obj",
+"ref": "7a1de8e4e9ed43aea81ea8d12c680948",
+"path": "glbs/000-027/7a1de8e4e9ed43aea81ea8d12c680948.glb",
+"n": "19 7a1de8e4e9ed43aea81ea8d12c680948 OBJ Large Travel Suitcase | Big guy | CC Attribution | 13308 5 49"
+},
+{
+"id": "bolso-1",
+"src": "obj",
+"ref": "1ac3789442f34d17a1605eb019eea9cc",
+"path": "glbs/000-129/1ac3789442f34d17a1605eb019eea9cc.glb",
+"n": "34 1ac3789442f34d17a1605eb019eea9cc OBJ 3_����� | afazel | CC Attribution | 18848 1 6"
+},
+{
+"id": "bolso-2",
+"src": "obj",
+"ref": "3513ae49853d48609fdf8b26020d3c4f",
+"path": "glbs/000-060/3513ae49853d48609fdf8b26020d3c4f.glb",
+"n": "36 3513ae49853d48609fdf8b26020d3c4f OBJ Bag B_Baked | P.Thomson | CC Attribution | 18502 2 76"
+},
+{
+"id": "percha",
+"src": "obj",
+"ref": "3b5ada364d634aa18007f9c8d8dc79ce",
+"path": "glbs/000-064/3b5ada364d634aa18007f9c8d8dc79ce.glb",
+"n": "0 3b5ada364d634aa18007f9c8d8dc79ce [clothes on hanger] Wood Clothes Hanger | ROH3D | CC Attribution | 1128 L509"
+},
+{
+"id": "ropa-1",
+"src": "obj",
+"ref": "6df08ef8a8504504911ef520cd870aa8",
+"path": "glbs/000-003/6df08ef8a8504504911ef520cd870aa8.glb",
+"n": "3 6df08ef8a8504504911ef520cd870aa8 [clothes on hanger] Hangers W Clothes | melaamory | CC Attribution | 251176 L270"
+},
+{
+"id": "ropa-2",
+"src": "obj",
+"ref": "117fc4a6e8304a858dfaf2adc2c782a0",
+"path": "glbs/000-065/117fc4a6e8304a858dfaf2adc2c782a0.glb",
+"n": "18 117fc4a6e8304a858dfaf2adc2c782a0 [hanging clothes] Hanging Shirt By Camille Kleinman | camillekleinman | CC Attribution | 144332 L77"
+},
+{
+"id": "ropa-3",
+"src": "obj",
+"ref": "37b92fbde5ca45448c50fc2cb6a376d8",
+"path": "glbs/000-084/37b92fbde5ca45448c50fc2cb6a376d8.glb",
+"n": "5 37b92fbde5ca45448c50fc2cb6a376d8 [clothes on hanger] Hangers and Pants | dudecon | CC Attribution | 1890 L223"
+},
+{
+"id": "ropa-4",
+"src": "obj",
+"ref": "14cc81980a06473a820f811596418fae",
+"path": "glbs/000-118/14cc81980a06473a820f811596418fae.glb",
+"n": "1 14cc81980a06473a820f811596418fae [clothes on hanger] Hangers and Long Sleeve Shirt | dudecon | CC Attribution | 3676 L406"
+},
+{
+"id": "toalla",
+"src": "obj",
+"ref": "c5f9e72edf7d4b5eaa2ec9b95c3b099d",
+"path": "glbs/000-109/c5f9e72edf7d4b5eaa2ec9b95c3b099d.glb",
+"n": "28 c5f9e72edf7d4b5eaa2ec9b95c3b099d [folded towels] Folded Towel | Nicothin | CC Attribution | 34304 L208"
+},
+{
+"id": "pantuflas",
+"src": "obj",
+"ref": "ac25fc96e7ff4c138d8503b1072b7ea3",
+"path": "glbs/000-117/ac25fc96e7ff4c138d8503b1072b7ea3.glb",
+"n": "33 ac25fc96e7ff4c138d8503b1072b7ea3 [slippers] house slippers | headless_christ | CC Attribution | 3924 L96"
+},
+{
+"id": "cafetera",
+"src": "obj",
+"ref": "75a85f94350c4ea293b09067e8e0b995",
+"path": "glbs/000-056/75a85f94350c4ea293b09067e8e0b995.glb",
+"n": "40 75a85f94350c4ea293b09067e8e0b995 [espresso machine] Coffee Machine Asset | FelixMatveev | CC Attribution | 502 L43"
+},
+{
+"id": "cafetera-2",
+"src": "obj",
+"ref": "3ada9ec69a544dd88dd9be890d0cf6e5",
+"path": "glbs/000-103/3ada9ec69a544dd88dd9be890d0cf6e5.glb",
+"n": "42 3ada9ec69a544dd88dd9be890d0cf6e5 [espresso machine] Espresso Machine | Nicole Harris | CC Attribution | 6514 L9"
+},
+{
+"id": "minibar",
+"src": "obj",
+"ref": "fdc5246af3454039bcf99d8df795d171",
+"path": "glbs/000-153/fdc5246af3454039bcf99d8df795d171.glb",
+"n": "44 fdc5246af3454039bcf99d8df795d171 [mini fridge] Mini Cooler | The Mallu | CC Attribution | 2094 L14"
+},
+{
+"id": "orquidea",
+"src": "obj",
+"ref": "9e351f19b3ba4910b7d15954e49ae178",
+"path": "glbs/000-024/9e351f19b3ba4910b7d15954e49ae178.glb",
+"n": "5 9e351f19b3ba4910b7d15954e49ae178 [orchid] Orchidea | Antonio Rossini | CC Attribution | 18248 L83"
+},
+{
+"id": "flores-1",
+"src": "obj",
+"ref": "826ec8fb717d4415a10d3af9ced10f3e",
+"path": "glbs/000-127/826ec8fb717d4415a10d3af9ced10f3e.glb",
+"n": "7 826ec8fb717d4415a10d3af9ced10f3e [flower vase bouquet] Flowers from team | avi | CC Attribution-NonCommercial-ShareAlike | 44567 L112"
+},
+{
+"id": "flores-2",
+"src": "obj",
+"ref": "a27208b05e1348bc9c23f761cdc5b724",
+"path": "glbs/000-157/a27208b05e1348bc9c23f761cdc5b724.glb",
+"n": "8 a27208b05e1348bc9c23f761cdc5b724 [flower vase bouquet] Tulips | SCADL & Co | CC Attribution | 116897 L90"
+},
+{
+"id": "peonias",
+"src": "obj",
+"ref": "c95c7a325d6a4fb4977204b87d77c803",
+"path": "glbs/000-075/c95c7a325d6a4fb4977204b87d77c803.glb",
+"n": "17 c95c7a325d6a4fb4977204b87d77c803 [peony] Peony at home | HoangHiepVu | CC Attribution | 644350 L116"
+},
+{
+"id": "bonsai",
+"src": "obj",
+"ref": "5793911821d04f73926ac4ab1d46727a",
+"path": "glbs/000-016/5793911821d04f73926ac4ab1d46727a.glb",
+"n": "21 5793911821d04f73926ac4ab1d46727a [bonsai] Old Tree | gelmi.com.br | CC Attribution | 124618 L2156"
+},
+{
+"id": "bonsai-2",
+"src": "obj",
+"ref": "8b73fd97545b468288cd9ba03c93d358",
+"path": "glbs/000-126/8b73fd97545b468288cd9ba03c93d358.glb",
+"n": "23 8b73fd97545b468288cd9ba03c93d358 [bonsai] Bonsai | Vermos | CC Attribution | 13797 L414"
+},
+{
+"id": "fruta",
+"src": "obj",
+"ref": "373c679b7bd644aea12373945834e973",
+"path": "glbs/000-121/373c679b7bd644aea12373945834e973.glb",
+"n": "29 373c679b7bd644aea12373945834e973 [fruit bowl] Fruit Bowl | Meerschaum Digital | CC Attribution | 22736 L262"
+},
+{
+"id": "cubitera",
+"src": "obj",
+"ref": "e14a2e218f6e4a588489e4b5508bff5e",
+"path": "glbs/000-127/e14a2e218f6e4a588489e4b5508bff5e.glb",
+"n": "35 e14a2e218f6e4a588489e4b5508bff5e [champagne bucket] Bac a glaçons | SalrunMacaod | CC Attribution-NonCommercial | 3160 L12"
+},
+{
+"id": "copas",
+"src": "obj",
+"ref": "c466971661f04251b159319b7dcc50a5",
+"path": "glbs/000-137/c466971661f04251b159319b7dcc50a5.glb",
+"n": "40 c466971661f04251b159319b7dcc50a5 [wine glass] Bar Glasses | Saandy | CC Attribution | 43698 L493"
+},
+{
+"id": "vinos",
+"src": "obj",
+"ref": "51afc2f857cb41b3b93b2f43835d2ba8",
+"path": "glbs/000-090/51afc2f857cb41b3b93b2f43835d2ba8.glb",
+"n": "42 51afc2f857cb41b3b93b2f43835d2ba8 [wine glass] Wine Objects | Paul | CC Attribution | 12660 L281"
+},
+{
+"id": "jarron-chino-1",
+"src": "obj",
+"ref": "76a3f7bf75d049458dfaa48aa342e0b8",
+"path": "glbs/000-110/76a3f7bf75d049458dfaa48aa342e0b8.glb",
+"n": "45 76a3f7bf75d049458dfaa48aa342e0b8 [chinese vase] Baluster vase, from a five-piece garniture | The Smithsonian Institution | CC0 Public Domain | 149999 L503"
+},
+{
+"id": "jarron-chino-2",
+"src": "obj",
+"ref": "656f83a4d9224c29abc82ade2207d2ce",
+"path": "glbs/000-062/656f83a4d9224c29abc82ade2207d2ce.glb",
+"n": "47 656f83a4d9224c29abc82ade2207d2ce [chinese vase] Porcelain China Vase | rz | CC Attribution-NonCommercial | 24512 L356"
+},
+{
+"id": "jarron-chino-3",
+"src": "obj",
+"ref": "a3c111001d6347988612d99c8d2f6240",
+"path": "glbs/000-038/a3c111001d6347988612d99c8d2f6240.glb",
+"n": "49 a3c111001d6347988612d99c8d2f6240 [chinese vase] Chinese Cloisonné Vase - Low Poly/Game-Ready | revenorror | CC Attribution | 996 L182"
+},
+{
+"id": "incensario",
+"src": "obj",
+"ref": "1034cd8e4df5430cb874f012415a43b0",
+"path": "glbs/000-000/1034cd8e4df5430cb874f012415a43b0.glb",
+"n": "52 1034cd8e4df5430cb874f012415a43b0 [chinese painting] Ding censer with an openwork cover | Virtual Museums of Małopolska | CC0 Public Domain | 133000 L559"
+},
+{
+"id": "biombo-1",
+"src": "obj",
+"ref": "cbbc0ab5634946d3bfc949c0aff685e6",
+"path": "glbs/000-134/cbbc0ab5634946d3bfc949c0aff685e6.glb",
+"n": "59 cbbc0ab5634946d3bfc949c0aff685e6 [folding screen] 'Chrysanthemums by a Stream', byōbu | Thomas Flynn | CC Attribution | 52 L759"
+},
+{
+"id": "biombo-2",
+"src": "obj",
+"ref": "8216eedfb02c4b41badb0251242b0c6a",
+"path": "glbs/000-110/8216eedfb02c4b41badb0251242b0c6a.glb",
+"n": "62 8216eedfb02c4b41badb0251242b0c6a [folding screen] 柳橋図屏風 / Willows And Bridge | Thomas Flynn | CC Attribution | 52 L257"
+},
+{
+"id": "cuadro-montes",
+"src": "obj",
+"ref": "733b802f5a4743ef99ad574279d49920",
+"path": "glbs/000-019/733b802f5a4743ef99ad574279d49920.glb",
+"n": "44 733b802f5a4743ef99ad574279d49920 [chinese vase] The Vast Land | Shahriar Shahrabi | CC Attribution | 123560 L1255"
+},
+{
+"id": "ducha",
+"src": "obj",
+"ref": "e2c6a8dd490e4e4398378e1f6c9121a8",
+"path": "glbs/000-060/e2c6a8dd490e4e4398378e1f6c9121a8.glb",
+"n": "3 e2c6a8dd490e4e4398378e1f6c9121a8 [shower] Shower Cabin | Heliona | CC Attribution | 30434 L416"
+},
+{
+"id": "lavabo-1",
+"src": "obj",
+"ref": "b02727808f1f46468e071edfd291060e",
+"path": "glbs/000-035/b02727808f1f46468e071edfd291060e.glb",
+"n": "8 b02727808f1f46468e071edfd291060e [washbasin] Wash Basin Stand | Ren Viro Store | CC Attribution | 5764 L197"
+},
+{
+"id": "lavabo-2",
+"src": "obj",
+"ref": "e5cf10304ffb4c11bc7841b584ccd706",
+"path": "glbs/000-066/e5cf10304ffb4c11bc7841b584ccd706.glb",
+"n": "14 e5cf10304ffb4c11bc7841b584ccd706 [bathroom sink] Bathroom Sink Cabinet | jimbogies | CC Attribution | 20541 L242"
+},
+{
+"id": "secador",
+"src": "obj",
+"ref": "8a2ffb84162a4af2ba3a6560d10bafce",
+"path": "glbs/000-085/8a2ffb84162a4af2ba3a6560d10bafce.glb",
+"n": "18 8a2ffb84162a4af2ba3a6560d10bafce [hair dryer] Hair Dryer Philips | BlackFenix_URS | CC Attribution | 26192 L90"
+},
+{
+"id": "neceser",
+"src": "obj",
+"ref": "f00fd952b5c640a1babf70cce5312d79",
+"path": "glbs/000-070/f00fd952b5c640a1babf70cce5312d79.glb",
+"n": "24 f00fd952b5c640a1babf70cce5312d79 [toiletries] Toiletries | HippoStance | CC Attribution | 15832 L145"
+},
+{
+"id": "telefono",
+"src": "obj",
+"ref": "7351366cae2a4361aa3318f9d2fcb03a",
+"path": "glbs/000-132/7351366cae2a4361aa3318f9d2fcb03a.glb",
+"n": "27 7351366cae2a4361aa3318f9d2fcb03a [desk telephone] Lesson 20 Eiffel Tower Paramount Telephone | nika.tendetnik | CC Attribution | 10966 L259"
+},
+{
+"id": "libros-1",
+"src": "obj",
+"ref": "975887dad9a2474bacb9fec3850c48c5",
+"path": "glbs/000-085/975887dad9a2474bacb9fec3850c48c5.glb",
+"n": "38 975887dad9a2474bacb9fec3850c48c5 [books stack] Stack of Books 3D scan | grafi | CC Attribution | 30000 L227"
+},
+{
+"id": "libros-2",
+"src": "obj",
+"ref": "b08a7135cad84e0ca222a8cff075109b",
+"path": "glbs/000-126/b08a7135cad84e0ca222a8cff075109b.glb",
+"n": "37 b08a7135cad84e0ca222a8cff075109b [books stack] Harry Potter Books Stack | Milkislegit | CC Attribution | 49562 L257"
+},
+{
+"id": "auriculares",
+"src": "obj",
+"ref": "db92168ca39541939d0110e64a37f92e",
+"path": "glbs/000-047/db92168ca39541939d0110e64a37f92e.glb",
+"n": "48 db92168ca39541939d0110e64a37f92e [headphones] Headphones Free Model by Oscar Creative | OSCAR CREATIVO | CC Attribution | 58208 L870"
+},
+{
+"id": "camara",
+"src": "obj",
+"ref": "9de66868d0f240e985da00c9480bfc82",
+"path": "glbs/000-065/9de66868d0f240e985da00c9480bfc82.glb",
+"n": "60 9de66868d0f240e985da00c9480bfc82 [camera] Canon AT-1 Retro Camera | AleixoAlonso | CC Attribution | 17984 L2224"
+},
+{
+"id": "reloj-mano",
+"src": "obj",
+"ref": "99ca0cd55e234273a589ebaceb5f0c93",
+"path": "glbs/000-072/99ca0cd55e234273a589ebaceb5f0c93.glb",
+"n": "65 99ca0cd55e234273a589ebaceb5f0c93 [smartwatch] HuaWei Watch GT2 | DailyArt | CC Attribution-NonCommercial | 20608 L200"
+},
+{
+"id": "traje",
+"src": "obj",
+"ref": "93bc5a1c73f6445094f552029dabf4f2",
+"path": "glbs/000-011/93bc5a1c73f6445094f552029dabf4f2.glb",
+"n": "10 93bc5a1c73f6445094f552029dabf4f2 OBJ Suit | DailyArt | CC Attribution-NonCommercial | 142006 15 83"
+},
+{
+"id": "torre-shanghai",
+"src": "obj",
+"ref": "e24fd5a66bbb4faaa7a8e26d3e7478fa",
+"path": "glbs/000-138/e24fd5a66bbb4faaa7a8e26d3e7478fa.glb",
+"n": "torre-shanghai"
+},
+{
+"id": "torre-swfc",
+"src": "obj",
+"ref": "ce4389da68b54732b216fc04f765d4db",
+"path": "glbs/000-148/ce4389da68b54732b216fc04f765d4db.glb",
+"n": "torre-swfc"
+},
+{
+"id": "torre-perla",
+"src": "obj",
+"ref": "0bc2d057bbbb4ef0a753ccc02bd862e5",
+"path": "glbs/000-146/0bc2d057bbbb4ef0a753ccc02bd862e5.glb",
+"n": "torre-perla"
+},
+{
+"id": "torre-perla2",
+"src": "obj",
+"ref": "0f0bd28420fe40d6aadb9d3eaa63e6c1",
+"path": "glbs/000-074/0f0bd28420fe40d6aadb9d3eaa63e6c1.glb",
+"n": "torre-perla2"
+},
+{
+"id": "lujiazui",
+"src": "obj",
+"ref": "5b886f70b79e497ebe1834017866472e",
+"path": "glbs/000-059/5b886f70b79e497ebe1834017866472e.glb",
+"n": "lujiazui"
+},
+{
+"id": "laptop-g15",
+"src": "obj",
+"ref": "f632acb998334d6d9ecb581b81b1c3eb",
+"path": "glbs/000-028/f632acb998334d6d9ecb581b81b1c3eb.glb",
+"n": "laptop-g15"
+}
+]
