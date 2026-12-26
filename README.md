@@ -43,7 +43,7 @@ En el teléfono se camina con el pulgar izquierdo, se mira con el derecho y se u
 
 ## Calidad de imagen
 
-La página elige la calidad según la tarjeta gráfica y ajusta la resolución sola si el equipo no llega. En Ajustes se ve cuál está usando. Si el equipo tiene dos y el navegador usa la integrada, se cambia en Windows: Configuración, Sistema, Pantalla, Gráficos.
+La imagen sale siempre a la resolución real de la pantalla (hasta 2 puntos por punto de CSS). Si la tarjeta gráfica no llega a dibujarla entera en cada cuadro, dibuja una parte distinta cada vez y las va sumando (`src/mundo/nitidez.js`), así que los bordes quedan limpios sin perder fluidez. En Ajustes se ve qué tarjeta y qué resolución está usando. Si el equipo tiene dos y el navegador usa la integrada, se cambia en Windows: Configuración, Sistema, Pantalla, Gráficos.
 
 ## Uso
 

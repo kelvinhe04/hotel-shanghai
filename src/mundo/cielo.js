@@ -7,13 +7,13 @@ export const HORAS = {
   noche: { nombre: 'Noche', sol: [.35, .5, -.7], solCol: c('#7f9cd6').multiplyScalar(.09), cenit: c('#0e1b40'), horiz: c('#4c4566'), suelo: c('#1a1c2c'), niebla: c('#2c2f52'), dens: .00007, amb: c('#4a5c90').multiplyScalar(.42), noche: 1, estrellas: 1, ext: .8, inter: 1, solInt: .0, cieloInt: .8, expo: 1, nube: c('#5a5478') },
 };
 export const uCielo = { uSol: { value: new THREE.Vector3(0, 1, 0) }, uSolCol: { value: c('#fff') }, uCenit: { value: c('#fff') }, uHoriz: { value: c('#fff') }, uSuelo: { value: c('#fff') }, uNiebla: { value: c('#fff') }, uDens: { value: 0 }, uAmb: { value: c('#fff') }, uNoche: { value: 0 }, uEstrellas: { value: 0 }, uT: { value: 0 }, uExt: { value: 1 }, uGiro: { value: 0 }, uNube: { value: c('#fff') },
-  uSomb: { value: 0 }, tSomb: { value: null }, mSomb: { value: new THREE.Matrix4() }, tAlt: { value: null }, uAlt: { value: new THREE.Vector4(0, 0, 3000, 0) }, uEnt: { value: 0 }, tEnt: { value: null }, uDet: { value: 1 } };
+  uSomb: { value: 0 }, tSomb: { value: null }, mSomb: { value: new THREE.Matrix4() }, tAlt: { value: null }, uAlt: { value: new THREE.Vector4(0, 0, 3000, 0) }, uEnt: { value: 0 }, tEnt: { value: null }, uDet: { value: 1 }, uFino: { value: 1 } };
 export function ponHora(id) {
   const h = HORAS[id]; uCielo.uSol.value.set(...h.sol).normalize(); for (const [k, v] of [['uSolCol', 'solCol'], ['uCenit', 'cenit'], ['uHoriz', 'horiz'], ['uSuelo', 'suelo'], ['uNiebla', 'niebla'], ['uAmb', 'amb'], ['uNube', 'nube']]) uCielo[k].value.copy(h[v]);
   uCielo.uDens.value = h.dens; uCielo.uNoche.value = h.noche; uCielo.uEstrellas.value = h.estrellas; uCielo.uExt.value = h.ext; return h;
 }
 export const GLSL_CIELO = /* glsl */`
-uniform vec3 uSol, uSolCol, uCenit, uHoriz, uSuelo, uNiebla, uAmb; uniform float uDens, uNoche, uEstrellas, uT, uExt, uSomb, uEnt, uDet; uniform highp sampler2DShadow tSomb; uniform sampler2D tAlt; uniform samplerCube tEnt; uniform mat4 mSomb; uniform vec4 uAlt;
+uniform vec3 uSol, uSolCol, uCenit, uHoriz, uSuelo, uNiebla, uAmb; uniform float uDens, uNoche, uEstrellas, uT, uExt, uSomb, uEnt, uDet, uFino; uniform highp sampler2DShadow tSomb; uniform sampler2D tAlt; uniform samplerCube tEnt; uniform mat4 mSomb; uniform vec4 uAlt;
 float h11(float p){ p = fract(p * .1031); p *= p + 33.33; p *= p + p; return fract(p); }
 float h21(vec2 p){ vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
 float ruido(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h21(i), h21(i + vec2(1, 0)), f.x), mix(h21(i + vec2(0, 1)), h21(i + vec2(1, 1)), f.x), f.y); }

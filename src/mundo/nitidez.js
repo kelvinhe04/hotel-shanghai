@@ -1,0 +1,46 @@
+// Nitidez: cada cuadro se dibuja con un desplazamiento distinto, menor que un punto, y se suma a los anteriores hasta llenar la resolución real de la pantalla.
+// Si la cámara se mueve, la imagen acumulada se lleva a su sitio con la profundidad; lo que ya no coincide con lo que se ve ahora se descarta.
+import * as THREE from 'three'; import { Pass } from 'postprocessing';
+const halton = (i, b) => { let f = 1, r = 0; for (; i > 0; i = Math.floor(i / b)) { f /= b; r += f * (i % b); } return r; }, SERIE = Array.from({ length: 32 }, (_, i) => [halton(i + 1, 2) - .5, halton(i + 1, 3) - .5]);
+const VERT = 'in vec3 position; out vec2 vUv; void main(){ vUv = position.xy * .5 + .5; gl_Position = vec4(position.xy, 1., 1.); }';
+// 1) a la resolución que se dibuja: color, media y variación de los vecinos, y cuánto se movió cada punto
+const PREPARA = /* glsl */`precision highp float; precision highp sampler2D;
+in vec2 vUv; layout(location=0) out vec4 s0; layout(location=1) out vec4 s1; layout(location=2) out vec4 s2; uniform sampler2D tCua, tPro; uniform vec2 uBajo, uDes; uniform mat4 uInt, uCiu; uniform float uDentro, uFondo, uLejos, uAntes;
+vec3 lee(ivec2 p){ vec3 c = clamp(texelFetch(tCua, clamp(p, ivec2(0), ivec2(uBajo) - 1), 0).rgb, 0., 1.); return max(1.055 * pow(c, vec3(.41667)) - .055, c * 0.); }
+float hondo(ivec2 p){ return texelFetch(tPro, clamp(p, ivec2(0), ivec2(uBajo) - 1), 0).r; }
+void main(){ ivec2 c = ivec2(gl_FragCoord.xy); vec3 k = lee(c), m = k, m2 = k * k, o = k; for (int i = 0; i < 9; i++) { if (i == 4) continue; k = lee(c + ivec2(i % 3 - 1, i / 3 - 1)); m += k; m2 += k * k; } m /= 9.;
+  vec2 mv = vec2(0.); float mem = 1.; if (uAntes > .5) { // el punto más cercano de alrededor manda: los bordes se mueven con el objeto y no con el fondo
+    float z = hondo(c); z = min(z, min(min(hondo(c + ivec2(1, 1)), hondo(c + ivec2(-1, 1))), min(hondo(c + ivec2(1, -1)), hondo(c + ivec2(-1, -1))))); bool fondo = z > .9999999; if (fondo && uDentro < .5) mem = .06; /* el cielo no tiene bordes: casi sin memoria no deja estelas */ if (!(fondo && uFondo > .5)) { vec2 uv = (gl_FragCoord.xy - uDes) / uBajo; vec4 h = vec4(uv * 2. - 1., (uDentro > .5 && fondo ? uLejos : z) * 2. - 1., 1.); h = (uDentro > .5 && !fondo ? uInt : uCiu) * h; mv = h.xy / h.w * .5 + .5 - uv; } }
+  s0 = vec4(o, mem); s1 = vec4(m, mv.x); s2 = vec4(sqrt(max(m2 / 9. - m * m, 0.)), mv.y); }`;
+// 2) a la resolución de la pantalla: suma con lo acumulado
+const SUMA = /* glsl */`precision highp float; precision highp sampler2D;
+in vec2 vUv; out vec4 sal; uniform sampler2D tHis, tCol, tMed, tVar; uniform vec2 uBajo, uAlto, uDes; uniform float uTope, uGama, uAntes;
+// historia con filtro de Catmull-Rom en 5 lecturas: no se emborrona al moverse
+vec4 historia(vec2 uv){ vec2 p = uv * uAlto, c = floor(p - .5) + .5, f = p - c, w0 = f * (-.5 + f * (1. - .5 * f)), w1 = 1. + f * f * (-2.5 + 1.5 * f), w2 = f * (.5 + f * (2. - 1.5 * f)), w3 = f * f * (-.5 + .5 * f), w12 = w1 + w2, a = (c - 1.) / uAlto, b = (c + w2 / w12) / uAlto, d = (c + 2.) / uAlto;
+  float A = w12.x * w0.y, B = w0.x * w12.y, C = w12.x * w12.y, D = w3.x * w12.y, F = w12.x * w3.y; vec4 m = texture(tHis, b); vec3 s = texture(tHis, vec2(b.x, a.y)).rgb * A + texture(tHis, vec2(a.x, b.y)).rgb * B + m.rgb * C + texture(tHis, vec2(d.x, b.y)).rgb * D + texture(tHis, vec2(b.x, d.y)).rgb * F; return vec4(max(s / (A + B + C + D + F), 0.), m.a); }
+void main(){
+  vec2 q = vUv * uBajo + uDes, g = floor(q - .5), f = q - .5 - g, esc = uAlto / uBajo; ivec2 c = ivec2(g), n = ivec2(uBajo) - 1; vec4 dx = vec4(f.x, 1. - f.x, f.x, 1. - f.x), dy = vec4(f.y, f.y, 1. - f.y, 1. - f.y), d2 = dx * dx + dy * dy, w = exp(d2 * -2.4);
+  vec4 s4 = (texelFetch(tCol, clamp(c, ivec2(0), n), 0) * w.x + texelFetch(tCol, clamp(c + ivec2(1, 0), ivec2(0), n), 0) * w.y + texelFetch(tCol, clamp(c + ivec2(0, 1), ivec2(0), n), 0) * w.z + texelFetch(tCol, clamp(c + ivec2(1, 1), ivec2(0), n), 0) * w.w) / (w.x + w.y + w.z + w.w); vec3 s = s4.rgb;
+  float cer = exp(min(min(d2.x, d2.y), min(d2.z, d2.w)) * esc.x * esc.x * -1.15), peso = max(cer, .04); if (uAntes < -.5) { sal = vec4(s, peso); return; }
+  ivec2 e = clamp(ivec2(floor(q)), ivec2(0), n); vec4 m = texelFetch(tMed, e, 0), v = texelFetch(tVar, e, 0), h; if (uAntes > .5) { vec2 uv = vUv + vec2(m.a, v.a); if (any(lessThan(uv, vec2(0.))) || any(greaterThan(uv, vec2(1.)))) { sal = vec4(s, peso); return; } h = historia(uv); } else h = texelFetch(tHis, ivec2(gl_FragCoord.xy), 0);
+  vec3 r = clamp(h.rgb, m.rgb - v.rgb * uGama - .004, m.rgb + v.rgb * uGama + .004); vec3 df = abs(r - h.rgb); float t = min(h.a * (1. - smoothstep(.03, .5, df.r + df.g + df.b) * .75), uTope * s4.a); sal = vec4((r * t + s * peso) / (t + peso), t + peso); }`;
+// 3) a la pantalla, con un toque de enfoque y un grano invisible que evita franjas en el cielo
+const FINAL = /* glsl */`precision highp float; precision highp sampler2D; in vec2 vUv; out vec4 sal; uniform sampler2D tHis; uniform float uFilo;
+void main(){ ivec2 p = ivec2(gl_FragCoord.xy), n = textureSize(tHis, 0) - 1; vec3 c = texelFetch(tHis, p, 0).rgb, a = texelFetch(tHis, ivec2(min(p.x + 1, n.x), p.y), 0).rgb, b = texelFetch(tHis, ivec2(max(p.x - 1, 0), p.y), 0).rgb, d = texelFetch(tHis, ivec2(p.x, min(p.y + 1, n.y)), 0).rgb, e = texelFetch(tHis, ivec2(p.x, max(p.y - 1, 0)), 0).rgb; vec3 lo = min(c, min(min(a, b), min(d, e))), hi = max(c, max(max(a, b), max(d, e))); c = clamp(c + (c * 4. - a - b - d - e) * uFilo, lo, hi); c += (fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) - .5) / 255.; sal = vec4(c, 1.); }`;
+const mat = (f, u) => new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: VERT, fragmentShader: f, uniforms: u, depthTest: false, depthWrite: false, toneMapped: false });
+export class Nitidez extends Pass {
+  constructor(m) { super('Nitidez'); Object.assign(this, { m, needsSwap: false, needsDepthTexture: true, i: 0, n: 0, listo: false, clave: '' }); const v = x => ({ value: x });
+    const U = this.U = { tCua: v(null), tHis: v(null), tPro: v(null), tCol: v(null), tMed: v(null), tVar: v(null), uBajo: v(new THREE.Vector2(1, 1)), uAlto: v(new THREE.Vector2(1, 1)), uDes: v(new THREE.Vector2()), uInt: v(new THREE.Matrix4()), uCiu: v(new THREE.Matrix4()), uDentro: v(0), uFondo: v(0), uLejos: v(1), uTope: v(8), uGama: v(1), uAntes: v(-1) }; this.prepara = mat(PREPARA, U); this.suma = mat(SUMA, U); this.B = new THREE.WebGLRenderTarget(1, 1, { count: 3, type: THREE.HalfFloatType, depthBuffer: false, generateMipmaps: false, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter }); [U.tCol.value, U.tMed.value, U.tVar.value] = this.B.textures; this.final = mat(FINAL, { tHis: v(null), uFilo: v(.12) }); const o = () => new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, depthBuffer: false, generateMipmaps: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter }); this.H = [o(), o()]; this.vp = [new THREE.Matrix4(), new THREE.Matrix4()]; this.pos = [new THREE.Vector3(), new THREE.Vector3()]; }
+  setDepthTexture(t) { this.U.tPro.value = t; }
+  setSize(w, h) { this.U.uBajo.value.set(w, h); this.B.setSize(w, h); }
+  alto(w, h) { if (this.H[0].width === w && this.H[0].height === h) return; for (const t of this.H) t.setSize(w, h); this.U.uAlto.value.set(w, h); this.listo = false; }
+  olvida() { this.listo = false; }
+  // desplazamiento de este cuadro, en puntos de la imagen que se dibuja
+  desplaza() { this.i = (this.i + 1) % SERIE.length; return SERIE[this.i]; }
+  render(r, entrada) {
+    const m = this.m, U = this.U, cs = [m.cam, m.camCiudad], cl = `${m.verInterior}${m.verCiudad}`; if (cl !== this.clave) { this.clave = cl; this.listo = false; } let mov = 0;
+    cs.forEach((c, i) => { const vp = new THREE.Matrix4().multiplyMatrices(c.projectionMatrix, c.matrixWorldInverse), p = new THREE.Vector3().setFromMatrixPosition(c.matrixWorld), a = vp.elements, b = this.vp[i].elements; if (i === 0 ? m.verInterior : m.verCiudad) { for (let k = 0; k < 16; k++) mov = Math.max(mov, Math.abs(a[k] - b[k]) / (1 + Math.abs(b[k]))); if (p.distanceTo(this.pos[i]) > (i ? 160 : 1.2) && !(i && m.verInterior)) this.listo = false; } (i ? U.uCiu : U.uInt).value.copy(this.vp[i]).multiply(vp.clone().invert()); this.vp[i].copy(vp); this.pos[i].copy(p); });
+    const quieta = mov < 3e-6; this.n = quieta ? this.n + 1 : 0; U.uAntes.value = !this.listo ? -1 : quieta ? 0 : 1; U.uTope.value = quieta ? Math.min(28, 6 + this.n) : 6; U.uGama.value = quieta ? 3 : 1.2; U.uDentro.value = m.verInterior ? 1 : 0; U.uFondo.value = m.verCiudad ? 0 : 1; { const e = m.camCiudad.projectionMatrix.elements; U.uLejos.value = ((-900 * e[10] + e[14]) / 900 + 1) / 2; }
+    U.tCua.value = entrada.texture; U.uDes.value.set(m.des[0], m.des[1]); U.tHis.value = this.H[0].texture; this.fullscreenMaterial = this.prepara; r.setRenderTarget(this.B); r.render(this.scene, this.camera); this.fullscreenMaterial = this.suma; r.setRenderTarget(this.H[1]); r.render(this.scene, this.camera); this.H.reverse(); this.final.uniforms.tHis.value = this.H[0].texture; this.fullscreenMaterial = this.final; r.setRenderTarget(null); r.render(this.scene, this.camera); this.listo = true; }
+  dispose() { for (const t of [...this.H, this.B]) t.dispose(); this.prepara.dispose(); this.suma.dispose(); this.final.dispose(); }
+}
