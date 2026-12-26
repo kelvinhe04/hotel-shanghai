@@ -10,6 +10,8 @@ Siete modelos no permiten uso comercial (CC BY-NC y CC BY-NC-SA), así que este 
 
 ## Torres y objetos (Sketchfab, a través de Objaverse)
 
+De `torre-shanghai` y `torre-swfc` se usan los contornos de cada piso (`public/m/torres.json`, generado con `npm run torres`); el cristal, los perfiles y los cuartos que se ven detrás son propios.
+
 | Archivo | Modelo | Autor | Licencia |
 |---|---|---|---|
 | `torre-shanghai` | [Shanghai Tower](https://sketchfab.com/3d-models/shanghai-tower-e24fd5a66bbb4faaa7a8e26d3e7478fa) | [NanoRay](https://sketchfab.com/NanoRay) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

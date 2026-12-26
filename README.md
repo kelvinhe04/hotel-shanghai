@@ -2,9 +2,17 @@
 
 Cuatro hoteles de Shanghái en 3D que se recorren cuarto por cuarto: https://kelvinhe04.github.io/hotel-shanghai/
 
-![La laptop sobre el escritorio de la habitación 8808](public/portada.jpg)
+![La Torre de Shanghái al atardecer, vista desde el río](public/portada.jpg)
 
 Hay 1172 habitaciones amuebladas y ninguna es igual a otra. En la 8808 del J Hotel, en el piso 88 de la Torre de Shanghái, está la laptop, una ASUS ROG Strix G16 con su teclado RGB y su barra de luz: te sientas y usas su escritorio, con carpetas, programas y ocho juegos. Las demás habitaciones no la tienen.
+
+## Recorrido
+
+1. Pasa el cursor por la torre: se enciende un piso y aparece su ficha.
+2. Con un clic, la cámara vuela hasta esa fachada y abre la habitación como maqueta, sin techo.
+3. Elige una estancia para bajar a verla. Desde ahí también puedes caminar por el cuarto, el pasillo y todo el hotel.
+
+«Mi habitación» lleva directo a la maqueta de la 8808.
 
 ## Hoteles
 
@@ -29,9 +37,13 @@ La ciudad sale de datos reales de OpenStreetMap. El interior de los hoteles es i
 | T | día, atardecer o noche |
 | H | ir a tu habitación |
 | O | ajustes de calidad, sonido y sensibilidad |
-| Esc | soltar el ratón o levantarte de la laptop |
+| Esc | soltar el ratón, levantarte de la laptop o volver de la maqueta a la torre |
 
-En el teléfono se camina con el pulgar izquierdo, se mira con el derecho y se usa todo con el botón rojo.
+En el teléfono se camina con el pulgar izquierdo, se mira con el derecho y se usa todo con el botón dorado.
+
+## Calidad de imagen
+
+La página elige la calidad según la tarjeta gráfica y ajusta la resolución sola si el equipo no llega. En Ajustes se ve cuál está usando. Si el equipo tiene dos y el navegador usa la integrada, se cambia en Windows: Configuración, Sistema, Pantalla, Gráficos.
 
 ## Uso
 
@@ -48,7 +60,9 @@ npm run publicar   # compila y publica dist/ en la rama gh-pages
 - Muebles y colores de cada estilo: `src/hotel/estilos.js`
 - Cómo se reparten los muebles: `src/hotel/distribuir.js`
 - Pasillos y salones: `src/hotel/pasillo.js`, `src/hotel/salon.js`
-- Ciudad, cielo y luz: `src/mundo/`
+- Ciudad, cielo y luz: `src/mundo/`; fachadas en `fachada.js`, torres de los hoteles en `torres.js`, maqueta en `maqueta.js`
+- Portada, ficha del piso y estancias: `src/ui/recorrido.js`
+- Contornos de las torres, piso por piso: `npm run torres`
 - Laptop y RGB: `src/laptop/`; su modelo 3D se genera con `npm run laptop` (`tools/laptop/`)
 - Escritorio, programas y juegos: `src/os/`
 - Modelos 3D: `tools/seleccion.json` y `tools/ajustes.mjs`, y después `npm run modelos`

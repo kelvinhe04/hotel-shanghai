@@ -1,0 +1,18 @@
+// Luz fija de la ciudad: sombra del sol, alturas para la luz del cielo y un reflejo panorámico. Se dibujan una vez por hora del día.
+import * as THREE from 'three'; import { uCielo } from './cielo.js';
+export class LuzCiudad {
+  constructor(r, S, { lado = 4096, cubo = 512 } = {}) {
+    Object.assign(this, { r, S }); const d = new THREE.DepthTexture(lado, lado, THREE.FloatType); d.minFilter = d.magFilter = THREE.LinearFilter; d.compareFunction = THREE.LessEqualCompare; this.rs = new THREE.WebGLRenderTarget(lado, lado, { depthTexture: d, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, format: THREE.RedFormat, type: THREE.UnsignedByteType, generateMipmaps: false }); this.cs = new THREE.OrthographicCamera();
+    this.ra = new THREE.WebGLRenderTarget(1024, 1024, { type: THREE.HalfFloatType, format: THREE.RGBAFormat, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }); this.rc = new THREE.WebGLCubeRenderTarget(cubo, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }); this.cc = new THREE.CubeCamera(5, 16000, this.rc);
+    this.mp = new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide }); this.ma = new THREE.ShaderMaterial({ vertexShader: 'varying float vY; void main(){ vec4 w = vec4(position, 1.);\n#ifdef USE_INSTANCING\n w = instanceMatrix * w;\n#endif\n w = modelMatrix * w; vY = w.y; gl_Position = projectionMatrix * viewMatrix * w; }', fragmentShader: 'varying float vY; void main(){ gl_FragColor = vec4(vY, 0., 0., 1.); }' });
+  }
+  libera() { for (const t of [this.rs, this.ra, this.rc]) t.dispose(); }
+  pasa(mat, cam, rt) { const { r, S } = this, R = r.getRenderTarget(), ac = r.autoClear, o = []; S.traverse(q => { if ((q.isMesh || q.isPoints) && q.visible && !q.userData.sombra) { o.push(q); q.visible = false; } }); S.overrideMaterial = mat; r.autoClear = true; const c = r.getClearColor(new THREE.Color()), a = r.getClearAlpha(); r.setClearColor(0, 1); r.setRenderTarget(rt); r.render(S, cam); r.setRenderTarget(R); r.setClearColor(c, a); S.overrideMaterial = null; r.autoClear = ac; for (const q of o) q.visible = true; }
+  hornea(ocultas = []) {
+    const u = uCielo, { r, S } = this; u.uSomb.value = 0; u.uEnt.value = 0; u.tSomb.value = u.tAlt.value = u.tEnt.value = null; S.updateMatrixWorld(true); const cx = -160, cz = -140;
+    if (!this.alturas) { const c = new THREE.OrthographicCamera(-1500, 1500, 1500, -1500, 1, 900); c.position.set(cx, 800, cz); c.up.set(0, 0, -1); c.lookAt(cx, 0, cz); c.updateMatrixWorld(); this.pasa(this.ma, c, this.ra); this.alturas = true; u.uAlt.value.set(cx, cz, 3000, 0); }
+    // la vista desde arriba tiene la z invertida respecto a la textura
+    const c = this.cs, d = u.uSol.value, w = 1250; c.up.set(0, 1, 0); c.position.set(cx, 0, cz).addScaledVector(d, 3200); c.lookAt(cx, 0, cz); c.left = -w; c.right = w; const alto = Math.min(w, w * d.y + 640 * Math.sqrt(1 - d.y * d.y)); c.top = alto; c.bottom = -w * Math.max(.3, d.y); c.near = 200; c.far = 6400; c.updateProjectionMatrix(); c.updateMatrixWorld(true); this.pasa(this.mp, c, this.rs);
+    u.mSomb.value.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1).multiply(c.projectionMatrix).multiply(c.matrixWorldInverse); u.tSomb.value = this.rs.depthTexture; u.tAlt.value = this.ra.texture; u.uSomb.value = 1;
+    const V = ocultas.filter(o => o.visible); for (const o of V) o.visible = false; const rf = S.userData.ref; if (rf) rf.uRef.value = 0; this.cc.position.set(0, 170, 0); this.cc.updateMatrixWorld(true); const R = r.getRenderTarget(), ac = r.autoClear; r.autoClear = true; this.cc.update(r, S); r.setRenderTarget(R); r.autoClear = ac; for (const o of V) o.visible = true; u.tEnt.value = this.rc.texture; u.uEnt.value = 1; }
+}
