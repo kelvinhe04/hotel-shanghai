@@ -1,14 +1,17 @@
 # Créditos
 
-Los muebles y objetos son modelos ya hechos por otras personas. A todos se les redujo la geometría, se comprimieron las texturas y se ajustó la escala; los cambios mayores se indican aparte.
+Los muebles y objetos son modelos ya hechos por otras personas; la laptop es propia. A todos se les redujo la geometría, se comprimieron las texturas y se ajustó la escala; los cambios mayores se indican aparte.
 
 Siete modelos no permiten uso comercial (CC BY-NC y CC BY-NC-SA), así que este sitio tampoco lo permite mientras los incluya. `flores-1.glb` se comparte con su misma licencia, CC BY-NC-SA 4.0.
 
-## Laptop, torres y objetos (Sketchfab, a través de Objaverse)
+## Laptop
+
+`laptop-g16` es un modelo propio de la ASUS ROG Strix G16 (G614, 2024), hecho para este proyecto con las medidas de la [ficha de ASUS](https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2024/spec/) y las fotos del producto. No incluye fotos ni archivos de ASUS. Se genera con `node tools/laptop.mjs`. El trazado del logo viene de [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0); ROG y su logo son marcas de ASUS.
+
+## Torres y objetos (Sketchfab, a través de Objaverse)
 
 | Archivo | Modelo | Autor | Licencia |
 |---|---|---|---|
-| `laptop-g15` | [Laptop Asus ROG Zephyrus G15 - Made with Blender](https://sketchfab.com/3d-models/laptop-asus-rog-zephyrus-g15-made-with-blender-f632acb998334d6d9ecb581b81b1c3eb) | [gbarzu](https://sketchfab.com/gbarzu) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `torre-shanghai` | [Shanghai Tower](https://sketchfab.com/3d-models/shanghai-tower-e24fd5a66bbb4faaa7a8e26d3e7478fa) | [NanoRay](https://sketchfab.com/NanoRay) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `torre-swfc` | [Shanghai WFC](https://sketchfab.com/3d-models/shanghai-wfc-ce4389da68b54732b216fc04f765d4db) | [NanoRay](https://sketchfab.com/NanoRay) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `torre-perla` | [Oriental Pearl Tower](https://sketchfab.com/3d-models/oriental-pearl-tower-0bc2d057bbbb4ef0a753ccc02bd862e5) | [Nancy.Z](https://sketchfab.com/nancy.Z) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -64,7 +67,7 @@ Siete modelos no permiten uso comercial (CC BY-NC y CC BY-NC-SA), así que este 
 | `traje` | [Suit](https://sketchfab.com/3d-models/suit-93bc5a1c73f6445094f552029dabf4f2) | [DailyArt](https://sketchfab.com/wxyj) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | `vinos` | [Wine Objects](https://sketchfab.com/3d-models/wine-objects-51afc2f857cb41b3b93b2f43835d2ba8) | [Paul](https://sketchfab.com/nathan.d1563) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-Cambios mayores: a la laptop se le añadieron la iluminación RGB por tecla, la barra de luz y la pantalla que funciona; a las torres, la iluminación nocturna; en `neceser` se quitó un paquete de papel; `toalla` pasó a blanco.
+Cambios mayores: a las torres se les añadió la iluminación nocturna; en `neceser` se quitó un paquete de papel; `toalla` pasó a blanco.
 
 ## Muebles (Amazon Berkeley Objects)
 

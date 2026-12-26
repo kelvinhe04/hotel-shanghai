@@ -4,7 +4,7 @@ Cuatro hoteles de Shanghái en 3D que se recorren cuarto por cuarto: https://kel
 
 ![La laptop sobre el escritorio de la habitación 8808](public/portada.jpg)
 
-Hay 1172 habitaciones amuebladas y ninguna es igual a otra. En la 8808 del J Hotel, en el piso 88 de la Torre de Shanghái, está la laptop ROG: te sientas y usas su escritorio, con carpetas, programas y ocho juegos. Las demás habitaciones no la tienen.
+Hay 1172 habitaciones amuebladas y ninguna es igual a otra. En la 8808 del J Hotel, en el piso 88 de la Torre de Shanghái, está la laptop, una ASUS ROG Strix G16 con su teclado RGB y su barra de luz: te sientas y usas su escritorio, con carpetas, programas y ocho juegos. Las demás habitaciones no la tienen.
 
 ## Hoteles
 
@@ -49,7 +49,7 @@ npm run publicar   # compila y publica dist/ en la rama gh-pages
 - Cómo se reparten los muebles: `src/hotel/distribuir.js`
 - Pasillos y salones: `src/hotel/pasillo.js`, `src/hotel/salon.js`
 - Ciudad, cielo y luz: `src/mundo/`
-- Laptop y RGB: `src/laptop/`
+- Laptop y RGB: `src/laptop/`; su modelo 3D se genera con `npm run laptop` (`tools/laptop/`)
 - Escritorio, programas y juegos: `src/os/`
 - Modelos 3D: `tools/seleccion.json` y `tools/ajustes.mjs`, y después `npm run modelos`
 

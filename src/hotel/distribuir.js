@@ -141,7 +141,7 @@ function intento(cu, cat, vuelta) {
   if (!mia) ponEscritorio(R.prob(.45) ? [PF, PD, PI_] : R.mezcla([PD, PI_, PF, Pb]));
   if (o.escritorio) {
     const e = o.escritorio; const L = sobre(e, lamp, e.w / 2 - .17, -.08, 0, { encendida: true, escala: Math.min(1, .48 / medida(lamp).h) }); luz(L.x, L.y + .3, L.z, 'lampara', .6);
-    if (mia) { o.laptop = sobre(e, 'laptop', -.05, .02, 0, { w: .354, h: .24, d: .264 }); sobre(e, 'auriculares', -e.w / 2 + .14, -.12, .5); sobre(e, 'camara', -e.w / 2 + .13, .14, .4); }
+    if (mia) { o.laptop = sobre(e, 'laptop', -.05, .05, 0, { w: .354, h: .24, d: .264 }); sobre(e, 'auriculares', -e.w / 2 + .14, -.12, .5); sobre(e, 'camara', -e.w / 2 + .13, .14, .4); }
     else { if (R.prob(.6)) sobre(e, 'libros-1', -e.w / 2 + .22, .02, R.entre(-.4, .4)); if (o.ocupada && R.prob(.4)) sobre(e, R.de(['auriculares', 'camara']), .02, .06, R.entre(-1, 1)); }
   }
   // sala: grupo completo si hay sitio, rincón de lectura si no

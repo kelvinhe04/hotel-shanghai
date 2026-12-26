@@ -9,6 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "modelos": "node tools/modelos.mjs",
+    "laptop": "node tools/laptop.mjs",
     "publicar": "vite build && node tools/deploy.mjs"
   },
   "dependencies": {

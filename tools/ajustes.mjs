@@ -26,7 +26,6 @@ export const MODELOS = {
   telefono: { h: .26, t: 6000 }, 'libros-1': { w: .28, t: 4000 }, 'libros-2': { w: .24, t: 4000 }, auriculares: { h: .2, t: 9000 }, camara: { w: .14, t: 7000 },
   'reloj-mano': { w: .09, t: 6000 }, traje: { h: 1.75, t: 16000, tx: 1024 },
   'torre-shanghai': { h: 632, t: 60000 }, 'torre-swfc': { h: 492, t: 9000 }, 'torre-perla': { h: 468, t: 12000, base: .12 }, 'torre-perla2': { h: 468, t: 12000 }, lujiazui: { t: 120000 },
-  'laptop-g15': { w: .355, t: 90000, tx: 2048 },
 };
 // Poly Haven (CC0)
 export const PH = {
